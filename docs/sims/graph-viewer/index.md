@@ -1,6 +1,7 @@
 # Learning Graph Viewer
 
 [Run the Learning Graph Viewer Fullscreen](main.html){ .md-button .md-button--primary }
+<iframe src="main.html" width="100%" height="700px" scrolling="no"></iframe>
 
 This viewer combines two powerful features for exploring learning graphs:
 

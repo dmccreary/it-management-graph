@@ -1,5 +1,9 @@
 # Learning Graph for IT Management Graphs
 
+
+[View the Learning Graph Fullscreen](../sims/graph-viewer/main.html)
+<iframe src="../sims/graph-viewer/main.html" width="100%" height="700px" scrolling="no"></iframe>
+
 This section contains the learning graph for this textbook.  A learning graph is
 a graph of concepts used in this textbook.  Each concept is represented by a
 node in a network graph.  Concepts are connected by directed edges that indicate
