@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Dependency Graph with Cycle Detection</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 1050px; margin: 0 auto; padding: 12px; }
+        h1 { font-size: 18px; color: #1a3a6c; margin-bottom: 4px; }
+        .subtitle { font-size: 12px; color: #666; margin-bottom: 10px; }
+        .layout { display: flex; gap: 10px; }
+        #network { flex: 1; height: 500px; background: white; border: 1px solid #dee2e6; border-radius: 8px; }
+        .sidebar { width: 260px; display: flex; flex-direction: column; gap: 8px; }
+        .panel { background: white; border: 1px solid #dee2e6; border-radius: 8px; padding: 12px; }
+        .panel h3 { font-size: 13px; color: #1a3a6c; margin-bottom: 8px; }
+        button { width: 100%; padding: 7px; border: none; border-radius: 4px; font-size: 12px; cursor: pointer; margin-bottom: 4px; font-weight: 600; }
+        .btn-detect { background: #e53935; color: white; }
+        .btn-cycle1 { background: #ff7043; color: white; }
+        .btn-cycle2 { background: #ffa726; color: white; }
+        .btn-dag { background: #43a047; color: white; }
+        .btn-reset { background: #6c757d; color: white; }
+        .cycle-box { padding: 8px; border-radius: 4px; margin-bottom: 6px; font-size: 11px; border-left: 3px solid; }
+        .cycle-1 { background: #fff3e0; border-color: #ff7043; }
+        .cycle-2 { background: #fff8e1; border-color: #ffa726; }
+        .cycle-box strong { display: block; font-size: 12px; margin-bottom: 2px; }
+        .stat-row { display: flex; justify-content: space-between; font-size: 11px; padding: 3px 0; border-bottom: 1px solid #f0f0f0; }
+        .legend { display: flex; flex-wrap: wrap; gap: 6px; }
+        .leg-item { display: flex; align-items: center; gap: 4px; font-size: 11px; }
+        .leg-dot { width: 12px; height: 12px; border-radius: 50%; }
+    </style>
+</head>
+<body>
+<div id="container">
+    <h1>Dependency Graph with Cycle Detection Visualization</h1>
+    <p class="subtitle">Identify circular dependencies that create deployment and operational complexity</p>
+    <div class="layout">
+        <div id="network"></div>
+        <div class="sidebar">
+            <div class="panel">
+                <h3>Controls</h3>
+                <button class="btn-detect" onclick="detectCycles()">Detect All Cycles</button>
+                <button class="btn-cycle1" onclick="showCycle(0)">Highlight Cycle 1</button>
+                <button class="btn-cycle2" onclick="showCycle(1)">Highlight Cycle 2</button>
+                <button class="btn-dag" onclick="showDAG()">Show DAG Portion</button>
+                <button class="btn-reset" onclick="resetGraph()">Reset</button>
+            </div>
+            <div class="panel">
+                <h3>Cycle Analysis</h3>
+                <div id="cycle-info">
+                    <p style="font-size:11px;color:#999">Click "Detect All Cycles" to analyze</p>
+                </div>
+            </div>
+            <div class="panel">
+                <h3>Statistics</h3>
+                <div id="stats">
+                    <div class="stat-row"><span>Total Nodes</span><span><b>18</b></span></div>
+                    <div class="stat-row"><span>Total Edges</span><span><b>20</b></span></div>
+                    <div class="stat-row"><span>Cycles Detected</span><span id="cycle-count"><b>—</b></span></div>
+                    <div class="stat-row"><span>Nodes in Cycles</span><span id="nodes-in-cycles"><b>—</b></span></div>
+                </div>
+            </div>
+            <div class="panel">
+                <h3>Legend</h3>
+                <div class="legend">
+                    <div class="leg-item"><div class="leg-dot" style="background:#1976d2"></div>Application</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#f57c00"></div>Database</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#e53935"></div>In Cycle</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#43a047"></div>DAG (healthy)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="dependency-graph-with-cycle-detection-visualization.js"></script>
+</body>
+</html>

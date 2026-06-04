@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Network vs Service Topology Comparison</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 900px; margin: 0 auto; padding: 10px; background: white; }
+        h1 { font-size: 17px; color: #1a3a6c; text-align: center; margin-bottom: 8px; }
+        #networks { display: flex; gap: 10px; }
+        .net-wrapper { flex: 1; }
+        .net-title {
+            font-size: 13px; font-weight: 700; text-align: center;
+            padding: 6px; border-radius: 6px 6px 0 0; color: #fff;
+        }
+        .net-title.physical { background: #37474F; }
+        .net-title.logical { background: #1565C0; }
+        .net-div { height: 460px; border: 1px solid #dee2e6; border-radius: 0 0 6px 6px; background: #fff; }
+        #info-panel {
+            margin-top: 10px; padding: 10px 14px;
+            background: #f1f3f5; border-radius: 8px; font-size: 13px;
+            min-height: 48px; border-left: 4px solid #1a3a6c;
+        }
+        #info-panel h3 { font-size: 14px; margin-bottom: 3px; color: #1a3a6c; }
+        .legend-row { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; font-size: 11px; }
+        .legend-item { display: flex; align-items: center; gap: 4px; }
+        .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Physical Network Topology vs Logical Service Topology</h1>
+        <div id="networks">
+            <div class="net-wrapper">
+                <div class="net-title physical">Physical Network Topology</div>
+                <div class="net-div" id="net-physical"></div>
+            </div>
+            <div class="net-wrapper">
+                <div class="net-title logical">Logical Service Topology</div>
+                <div class="net-div" id="net-logical"></div>
+            </div>
+        </div>
+        <div id="info-panel">
+            <h3>Click any node to see its role in both topologies</h3>
+            <p>Same infrastructure, different perspective. Physical view shows hardware connections; logical view shows service dependencies.</p>
+        </div>
+        <div class="legend-row">
+            <div class="legend-item"><div class="legend-dot" style="background:#546E7A"></div>Router/Switch</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#5C6BC0"></div>Server (Physical)</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#26A69A"></div>Service</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#EF5350"></div>Database</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#FFA726"></div>Load Balancer</div>
+        </div>
+    </div>
+    <script src="network-vs-service-topology-comparison-chart.js"></script>
+</body>
+</html>

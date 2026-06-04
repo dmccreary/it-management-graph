@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>RDBMS JOIN Performance by Hop Count</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 12px;
+            background: white;
+        }
+        h1 { font-size: 15px; text-align: center; color: #1a3a6c; margin-bottom: 2px; }
+        .subtitle { font-size: 11px; text-align: center; color: #666; margin-bottom: 8px; }
+        #controls { text-align: center; margin-bottom: 8px; }
+        #controls button {
+            background: #1a3a6c; color: white; border: none;
+            padding: 5px 14px; border-radius: 4px; cursor: pointer; font-size: 12px;
+        }
+        #controls button:hover { background: #2a5aac; }
+        #chart-wrapper { position: relative; height: 330px; }
+        .data-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 11px; }
+        .data-table th { background: #1a3a6c; color: white; padding: 4px 8px; text-align: center; }
+        .data-table td { border: 1px solid #dee2e6; padding: 4px 8px; text-align: center; }
+        .data-table tr:nth-child(even) { background: #f8f9fa; }
+        .note { font-size: 10px; color: #888; text-align: center; margin-top: 6px; }
+        .td-red { color: #c62828; font-weight: bold; }
+        .td-orange { color: #e65100; }
+        .td-green { color: #2e7d32; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Multi-Hop Query Performance: RDBMS vs Graph Database</h1>
+        <div class="subtitle">Why relational databases struggle with transitive dependencies</div>
+        <div id="controls">
+            <button id="toggleScale">Toggle Log/Linear Scale</button>
+        </div>
+        <div id="chart-wrapper">
+            <canvas id="chart"></canvas>
+        </div>
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Hops</th>
+                    <th style="color:#ffcdd2">RDBMS (no index)</th>
+                    <th style="color:#ffe0b2">RDBMS (indexed)</th>
+                    <th style="color:#c8e6c9">Graph DB</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td class="td-red">50 ms</td><td class="td-orange">8 ms</td><td class="td-green">5 ms</td></tr>
+                <tr><td>2</td><td class="td-red">800 ms</td><td class="td-orange">95 ms</td><td class="td-green">9 ms</td></tr>
+                <tr><td>3</td><td class="td-red">8,500 ms</td><td class="td-orange">1,200 ms</td><td class="td-green">13 ms</td></tr>
+                <tr><td>4</td><td class="td-red">45,000 ms</td><td class="td-orange">12,000 ms</td><td class="td-green">17 ms</td></tr>
+                <tr><td>5</td><td class="td-red">180,000 ms ⚠ TIMEOUT</td><td class="td-orange">65,000 ms ⚠</td><td class="td-green">21 ms</td></tr>
+                <tr><td>6</td><td class="td-red">N/A (timeout)</td><td class="td-orange">N/A (timeout)</td><td class="td-green">25 ms</td></tr>
+            </tbody>
+        </table>
+        <div class="note">Data based on benchmarks: 100,000 node dataset, avg fan-out 3 deps/node, PostgreSQL vs Neo4j</div>
+    </div>
+    <script src="query-performance-comparison-chart-rdbms-join-performance-by-hop-count.js"></script>
+</body>
+</html>

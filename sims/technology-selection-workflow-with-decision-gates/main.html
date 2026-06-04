@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Technology Selection Workflow with Decision Gates</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body { margin: 0; padding: 10px; background: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        h2 { font-size: 17px; color: #1a3a6c; margin: 0 0 6px 0; }
+        .subtitle { font-size: 12px; color: #666; margin-bottom: 10px; }
+        .timeline-bar { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+        .phase-badge { padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; color: white; }
+        #diagram-wrapper {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            overflow-x: auto;
+            min-height: 500px;
+        }
+        .mermaid svg { max-width: 100%; height: auto; }
+        .legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; font-size: 12px; }
+        .legend-item { display: flex; align-items: center; gap: 5px; }
+        .legend-dot { width: 12px; height: 12px; border-radius: 2px; }
+    </style>
+</head>
+<body>
+    <h2>Technology Selection Workflow with Decision Gates</h2>
+    <p class="subtitle">Structured process for evaluating and selecting IT management graph technology. Decision gates (diamonds) mark go/no-go checkpoints.</p>
+    <div class="timeline-bar">
+        <span class="phase-badge" style="background:#3498db">Week 1-2: Requirements</span>
+        <span class="phase-badge" style="background:#f39c12">Week 3-4: Vendor Screening</span>
+        <span class="phase-badge" style="background:#e67e22">Week 5-10: PoC &amp; Evaluation</span>
+        <span class="phase-badge" style="background:#9b59b6">Week 11-12: Decision</span>
+        <span class="phase-badge" style="background:#27ae60">Week 13+: Contract</span>
+    </div>
+    <div id="diagram-wrapper">
+        <div class="mermaid" id="main-diagram">
+        </div>
+    </div>
+    <div class="legend">
+        <strong>Legend:</strong>
+        <span class="legend-item"><span class="legend-dot" style="background:#3498db"></span> Requirements Phase</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#f1c40f"></span> Decision Gates</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#27ae60"></span> Vendor Engagement</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#e67e22"></span> Evaluation Phase</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#9b59b6"></span> Documentation</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#1e8449"></span> Completion</span>
+    </div>
+    <script src="technology-selection-workflow-with-decision-gates.js"></script>
+</body>
+</html>

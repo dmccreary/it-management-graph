@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>RBAC Permission Graph Visualization</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 960px; margin: 0 auto; padding: 10px; background: white; }
+        h1 { font-size: 15px; color: #1a3a6c; text-align: center; margin-bottom: 4px; }
+        .subtitle { font-size: 11px; color: #666; text-align: center; margin-bottom: 8px; }
+        #layout { display: flex; gap: 8px; }
+        #network { flex: 1; height: 480px; border: 1px solid #dee2e6; border-radius: 6px; background: #fafbfc; }
+        #sidebar { width: 220px; min-width: 220px; }
+        #legend { background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 6px; padding: 8px; margin-bottom: 8px; font-size: 11px; }
+        #legend h3 { font-size: 12px; margin-bottom: 6px; color: #1a3a6c; }
+        .legend-item { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+        #info-panel { background: #e3f2fd; border: 1px solid #90caf9; border-radius: 6px; padding: 8px; font-size: 11px; line-height: 1.5; min-height: 80px; }
+        #info-panel h4 { font-size: 12px; color: #1565c0; margin-bottom: 4px; }
+        .instruction { font-size: 10px; color: #888; margin-top: 6px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>RBAC Permission Graph Visualization</h1>
+        <div class="subtitle">Users → Roles → Resources with Role-Based Access Control</div>
+        <div id="layout">
+            <div id="network"></div>
+            <div id="sidebar">
+                <div id="legend">
+                    <h3>Legend</h3>
+                    <div class="legend-item"><span style="width:14px;height:14px;border-radius:50%;background:#64b5f6;border:2px solid #1565c0;display:inline-block;flex-shrink:0"></span> User</div>
+                    <div class="legend-item"><span style="width:14px;height:14px;border-radius:50%;background:#ce93d8;border:2px solid #6a1b9a;display:inline-block;flex-shrink:0"></span> Role</div>
+                    <div class="legend-item"><span style="width:14px;height:14px;background:#ffb74d;border:2px solid #e65100;display:inline-block;flex-shrink:0"></span> Database Resource</div>
+                    <div class="legend-item"><span style="width:14px;height:14px;background:#a5d6a7;border:2px solid #2e7d32;display:inline-block;flex-shrink:0"></span> System Resource</div>
+                    <hr style="margin:6px 0;border-color:#dee2e6">
+                    <div style="font-weight:bold;margin-bottom:4px">Edge Types</div>
+                    <div class="legend-item"><span style="width:20px;height:2px;background:#1565c0;display:inline-block;flex-shrink:0"></span> HAS_ROLE</div>
+                    <div class="legend-item"><span style="width:20px;border-top:2px dashed #2e7d32;display:inline-block;flex-shrink:0"></span> CAN_ACCESS</div>
+                    <div class="legend-item"><span style="width:20px;border-top:2px dotted #6a1b9a;display:inline-block;flex-shrink:0"></span> MEMBER_OF</div>
+                </div>
+                <div id="info-panel">
+                    <h4>Click a node to explore</h4>
+                    <p>Click any user, role, or resource to highlight their permission paths through the RBAC graph.</p>
+                </div>
+                <div class="instruction">Click nodes to highlight connections.<br>Scroll to zoom, drag to pan.</div>
+            </div>
+        </div>
+    </div>
+    <script src="rbac-permission-graph-visualization.js"></script>
+</body>
+</html>

@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/08-data-quality-and-management/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../09-query-performance-and-real-time-ops/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/08-data-quality-and-management/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/08-data-quality-and-management/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/08-data-quality-and-management/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-data-quality-and-data-management" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-graph-theory-and-database-foundations/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-graph-database-technologies/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_9">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 8 - Data Quality and Data Management Excellence
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-which-definition-most-accurately-captures-data-quality-in-the-context-of-it-management-graph-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Which definition most accurately captures "data quality" in the context of IT management graph data?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-an-it-management-graph-contains-a-server-node-whose-last_discovered-timestamp-is-14-months-old-which-data-quality-dimension-is-most-directly-violated" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. An IT management graph contains a server node whose last_discovered timestamp is 14 months old. Which data quality dimension is most directly violated?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-dmbok-framework-organizes-data-management-into-11-knowledge-areas-what-is-its-primary-contribution-to-it-management-graph-programs" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. The DMBOK framework organizes data management into 11 knowledge areas. What is its primary contribution to IT management graph programs?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-a-configuration-item-has-all-required-fields-populated-and-passes-schema-validation-but-its-owner-field-references-a-team-that-was-dissolved-two-years-ago-which-quality-dimension-failure-does-this-best-illustrate" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. A configuration item has all required fields populated and passes schema validation, but its owner field references a team that was dissolved two years ago. Which quality dimension failure does this best illustrate?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-what-is-the-distinction-between-a-data-owner-and-a-data-steward-in-a-data-governance-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. What is the distinction between a Data Owner and a Data Steward in a data governance model?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-data-lineage-tracking-in-an-it-management-graph-provides-which-capability-that-a-static-data-dictionary-cannot" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Data lineage tracking in an IT management graph provides which capability that a static data dictionary cannot?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-a-large-enterprise-maintains-separate-golden-records-for-servers-in-its-cmdb-this-practice-is-an-example-of-which-data-management-discipline" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. A large enterprise maintains separate "golden records" for servers in its CMDB. This practice is an example of which data management discipline?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-role-based-access-control-rbac-is-applied-to-an-it-management-graph-what-is-the-primary-security-benefit-over-giving-all-users-read-access-to-all-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Role-Based Access Control (RBAC) is applied to an IT management graph. What is the primary security benefit over giving all users read access to all nodes?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-a-data-catalog-entry-for-an-it-management-graph-node-type-includes-field-descriptions-acceptable-value-ranges-data-type-constraints-and-example-values-this-entry-is-an-example-of-which-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. A data catalog entry for an IT management graph node type includes field descriptions, acceptable value ranges, data type constraints, and example values. This entry is an example of which concept?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-json-schema-validation-is-applied-to-incoming-configuration-item-records-before-they-are-loaded-into-the-it-management-graph-which-combination-of-quality-dimensions-does-this-validation-most-directly-enforce" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. JSON Schema validation is applied to incoming configuration item records before they are loaded into the IT management graph. Which combination of quality dimensions does this validation most directly enforce?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../10-observability-and-automated-discovery/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../11-compliance-risk-and-security/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../12-digital-transformation-and-advanced-topics/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-which-definition-most-accurately-captures-data-quality-in-the-context-of-it-management-graph-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Which definition most accurately captures "data quality" in the context of IT management graph data?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-an-it-management-graph-contains-a-server-node-whose-last_discovered-timestamp-is-14-months-old-which-data-quality-dimension-is-most-directly-violated" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. An IT management graph contains a server node whose last_discovered timestamp is 14 months old. Which data quality dimension is most directly violated?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-dmbok-framework-organizes-data-management-into-11-knowledge-areas-what-is-its-primary-contribution-to-it-management-graph-programs" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. The DMBOK framework organizes data management into 11 knowledge areas. What is its primary contribution to IT management graph programs?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-a-configuration-item-has-all-required-fields-populated-and-passes-schema-validation-but-its-owner-field-references-a-team-that-was-dissolved-two-years-ago-which-quality-dimension-failure-does-this-best-illustrate" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. A configuration item has all required fields populated and passes schema validation, but its owner field references a team that was dissolved two years ago. Which quality dimension failure does this best illustrate?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-what-is-the-distinction-between-a-data-owner-and-a-data-steward-in-a-data-governance-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. What is the distinction between a Data Owner and a Data Steward in a data governance model?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-data-lineage-tracking-in-an-it-management-graph-provides-which-capability-that-a-static-data-dictionary-cannot" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Data lineage tracking in an IT management graph provides which capability that a static data dictionary cannot?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-a-large-enterprise-maintains-separate-golden-records-for-servers-in-its-cmdb-this-practice-is-an-example-of-which-data-management-discipline" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. A large enterprise maintains separate "golden records" for servers in its CMDB. This practice is an example of which data management discipline?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-role-based-access-control-rbac-is-applied-to-an-it-management-graph-what-is-the-primary-security-benefit-over-giving-all-users-read-access-to-all-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Role-Based Access Control (RBAC) is applied to an IT management graph. What is the primary security benefit over giving all users read access to all nodes?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-a-data-catalog-entry-for-an-it-management-graph-node-type-includes-field-descriptions-acceptable-value-ranges-data-type-constraints-and-example-values-this-entry-is-an-example-of-which-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. A data catalog entry for an IT management graph node type includes field descriptions, acceptable value ranges, data type constraints, and example values. This entry is an example of which concept?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-json-schema-validation-is-applied-to-incoming-configuration-item-records-before-they-are-loaded-into-the-it-management-graph-which-combination-of-quality-dimensions-does-this-validation-most-directly-enforce" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. JSON Schema validation is applied to incoming configuration item records before they are loaded into the IT management graph. Which combination of quality dimensions does this validation most directly enforce?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/08-data-quality-and-management/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-data-quality-and-data-management">Quiz: Data Quality and Data Management</h1>
+<p>Test your understanding of data quality dimensions, data governance roles, metadata, data lineage, master data management, and access control with these review questions.</p>
+<hr />
+<h4 id="1-which-definition-most-accurately-captures-data-quality-in-the-context-of-it-management-graph-data">1. Which definition most accurately captures "data quality" in the context of IT management graph data?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Data that has been validated against a formal JSON Schema and contains no syntax errors</li>
+<li>Data that is stored in a normalized relational schema with referential integrity constraints enforced</li>
+<li>Data that is fit for the specific purpose for which it is being used, measured across multiple quality dimensions</li>
+<li>Data that has been reviewed and approved by an executive data owner within the past 90 days</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Data quality is fundamentally about fitness for purpose—data that is accurate enough for one use case may be completely unfit for another. A server hostname that is 80% populated may be sufficient for a basic asset inventory but useless for automated DNS configuration. The DMBOK framework defines quality not as a binary pass/fail but as a multi-dimensional assessment against the specific needs of the consuming process or decision.</p>
+<p><strong>Concept Tested:</strong> Data Quality</p>
+</details>
+<hr />
+<h4 id="2-an-it-management-graph-contains-a-server-node-whose-last_discovered-timestamp-is-14-months-old-which-data-quality-dimension-is-most-directly-violated">2. An IT management graph contains a server node whose <code>last_discovered</code> timestamp is 14 months old. Which data quality dimension is most directly violated?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Accuracy — the stored values do not match the current real-world state of the server</li>
+<li>Completeness — the node is missing required properties that have not yet been populated</li>
+<li>Timeliness — the data is not current enough to reflect the present state of the managed environment</li>
+<li>Validity — the timestamp format does not conform to the ISO 8601 standard required by the schema</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Timeliness measures whether data is current enough to be useful for its intended purpose. A server record that has not been refreshed in 14 months is stale—it may reflect a configuration that no longer exists, miss newly installed software, or reference a server that has been decommissioned. Stale discovery data is one of the most common and damaging quality issues in CMDBs, because it causes incident responders to act on outdated topology information.</p>
+<p><strong>Concept Tested:</strong> Timeliness</p>
+</details>
+<hr />
+<h4 id="3-the-dmbok-framework-organizes-data-management-into-11-knowledge-areas-what-is-its-primary-contribution-to-it-management-graph-programs">3. The DMBOK framework organizes data management into 11 knowledge areas. What is its primary contribution to IT management graph programs?</h4>
+<div class="upper-alpha">
+<ol>
+<li>It provides a set of SQL query templates for validating data quality in relational CMDBs</li>
+<li>It defines a comprehensive vocabulary and structured approach for all aspects of data management, enabling organizations to assess maturity and prioritize improvement</li>
+<li>It mandates specific data retention periods and encryption standards that graph databases must implement to achieve compliance</li>
+<li>It specifies the exact graph schema that IT management platforms must use to represent configuration items and their relationships</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. The Data Management Body of Knowledge (DMBOK) provides a framework—not a prescriptive technical specification—that helps organizations understand the full scope of data management challenges. By covering areas from data governance and quality to metadata management and data security, it gives IT management graph programs a structured language for assessing what they do well and where critical gaps exist. Without this framework, teams often address symptoms rather than root causes of data quality problems.</p>
+<p><strong>Concept Tested:</strong> DMBOK</p>
+</details>
+<hr />
+<h4 id="4-a-configuration-item-has-all-required-fields-populated-and-passes-schema-validation-but-its-owner-field-references-a-team-that-was-dissolved-two-years-ago-which-quality-dimension-failure-does-this-best-illustrate">4. A configuration item has all required fields populated and passes schema validation, but its <code>owner</code> field references a team that was dissolved two years ago. Which quality dimension failure does this best illustrate?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Completeness — a required field should be empty rather than contain an invalid reference</li>
+<li>Timeliness — the record has not been updated since the team dissolution event occurred</li>
+<li>Consistency — the record conflicts with the organizational data that shows the team no longer exists</li>
+<li>Accuracy — the stored value does not reflect reality, since the team no longer exists as a valid owner</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>D</strong>. Accuracy measures whether data values correctly represent the real-world entity they describe. An <code>owner</code> field pointing to a dissolved team is factually wrong—the server has no valid owner in the current organization. While the record passes completeness and schema validation checks, it fails the accuracy dimension. This example illustrates why automated validation alone cannot ensure data quality: some inaccuracies require cross-referencing against external authoritative sources like HR systems.</p>
+<p><strong>Concept Tested:</strong> Accuracy</p>
+</details>
+<hr />
+<h4 id="5-what-is-the-distinction-between-a-data-owner-and-a-data-steward-in-a-data-governance-model">5. What is the distinction between a Data Owner and a Data Steward in a data governance model?</h4>
+<div class="upper-alpha">
+<ol>
+<li>A Data Owner manages physical storage infrastructure, while a Data Steward manages logical data models and schemas</li>
+<li>A Data Owner holds strategic accountability for data as a business asset, while a Data Steward handles the day-to-day operational tasks of maintaining quality, resolving issues, and enforcing standards</li>
+<li>A Data Owner creates and deletes data records, while a Data Steward only reads data to generate quality reports</li>
+<li>A Data Owner is an IT role responsible for database administration, while a Data Steward is a business role responsible for defining data requirements</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. In data governance, ownership and stewardship operate at different levels. A Data Owner is a senior business stakeholder who is accountable for a data domain—they make strategic decisions about what data should exist, how it should be used, and who should have access. A Data Steward operates daily within those boundaries: profiling data, resolving quality issues, enforcing naming standards, and coordinating with Data Custodians who manage the technical infrastructure. Both roles are necessary for effective governance.</p>
+<p><strong>Concept Tested:</strong> Data Owner / Data Steward</p>
+</details>
+<hr />
+<h4 id="6-data-lineage-tracking-in-an-it-management-graph-provides-which-capability-that-a-static-data-dictionary-cannot">6. Data lineage tracking in an IT management graph provides which capability that a static data dictionary cannot?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Data lineage defines the business rules and validation constraints that each data field must satisfy</li>
+<li>Data lineage shows where data originated, how it has been transformed, and how it flows between systems—enabling impact analysis when source data changes</li>
+<li>Data lineage enforces access control policies by recording which users have read or modified each data record</li>
+<li>Data lineage generates executive dashboards that aggregate data quality scores across all systems in the digital estate</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Data lineage answers the "where did this come from?" question by tracing the path of data from its origin through all transformations and systems it passes through. In IT management graphs, knowing that server configuration data flows from a discovery scanner through an ETL pipeline into the CMDB is critical when the scanner changes its output format—lineage reveals every downstream consumer that will be affected. A static data dictionary documents what fields mean but cannot capture this dynamic flow and transformation history.</p>
+<p><strong>Concept Tested:</strong> Data Lineage</p>
+</details>
+<hr />
+<h4 id="7-a-large-enterprise-maintains-separate-golden-records-for-servers-in-its-cmdb-this-practice-is-an-example-of-which-data-management-discipline">7. A large enterprise maintains separate "golden records" for servers in its CMDB. This practice is an example of which data management discipline?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Data Catalog management, which registers all authoritative data sources in a searchable inventory</li>
+<li>Schema Validation, which ensures all server records conform to a defined structure before ingestion</li>
+<li>Master Data Management, which creates and maintains a single authoritative version of key entities shared across multiple systems</li>
+<li>Reference Data management, which standardizes code values used consistently across enterprise systems</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Master Data Management (MDM) addresses the challenge of maintaining a single "golden record" for core business entities—servers, applications, business services, and personnel—that are referenced across many systems. When multiple discovery tools each report slightly different attributes for the same server, MDM defines the processes and rules for reconciling those versions into one authoritative record. Without MDM, the same server may appear as multiple conflicting nodes in the management graph, corrupting blast radius calculations and impact analysis.</p>
+<p><strong>Concept Tested:</strong> Master Data Management</p>
+</details>
+<hr />
+<h4 id="8-role-based-access-control-rbac-is-applied-to-an-it-management-graph-what-is-the-primary-security-benefit-over-giving-all-users-read-access-to-all-nodes">8. Role-Based Access Control (RBAC) is applied to an IT management graph. What is the primary security benefit over giving all users read access to all nodes?</h4>
+<div class="upper-alpha">
+<ol>
+<li>RBAC improves query performance by restricting the nodes each user can access, reducing the graph traversal scope</li>
+<li>RBAC ensures that sensitive data—such as security vulnerability details or financial impact properties—is accessible only to authorized roles, enforcing least-privilege principles</li>
+<li>RBAC automatically encrypts data in nodes that contain personally identifiable information before storing them in the graph database</li>
+<li>RBAC generates audit trails for every graph query, enabling compliance teams to verify that no unauthorized queries were executed</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. RBAC enforces the principle of least privilege by ensuring users can only access the data their role requires. In an IT management graph, a help-desk analyst may need to see application topology but not the security vulnerability scores that could reveal exploitable weaknesses. A financial analyst may need revenue impact properties on business service nodes but should not access detailed network configuration data. RBAC prevents over-exposure of sensitive graph data without restricting legitimate operational use.</p>
+<p><strong>Concept Tested:</strong> RBAC / Security Model</p>
+</details>
+<hr />
+<h4 id="9-a-data-catalog-entry-for-an-it-management-graph-node-type-includes-field-descriptions-acceptable-value-ranges-data-type-constraints-and-example-values-this-entry-is-an-example-of-which-concept">9. A data catalog entry for an IT management graph node type includes field descriptions, acceptable value ranges, data type constraints, and example values. This entry is an example of which concept?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Validation Rules — the catalog entry defines the constraints used to reject non-conforming records at ingestion time</li>
+<li>Reference Data — the catalog entry provides the code lists and enumerated values used in the graph's property fields</li>
+<li>Metadata — the catalog entry is data about data, describing the structure, meaning, and constraints of the node type</li>
+<li>Data Lineage — the catalog entry traces the origin and transformation history of the node type's properties</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Metadata is data that describes other data. A data catalog entry that documents field names, data types, acceptable ranges, and descriptions is technical and business metadata about the node type—not the node data itself. This metadata enables data consumers to understand what they are working with, data stewards to enforce standards, and automated tools to validate incoming records. Without metadata, IT management graph data becomes an opaque collection of properties whose meaning and quality cannot be assessed.</p>
+<p><strong>Concept Tested:</strong> Metadata / Data Catalog</p>
+</details>
+<hr />
+<h4 id="10-json-schema-validation-is-applied-to-incoming-configuration-item-records-before-they-are-loaded-into-the-it-management-graph-which-combination-of-quality-dimensions-does-this-validation-most-directly-enforce">10. JSON Schema validation is applied to incoming configuration item records before they are loaded into the IT management graph. Which combination of quality dimensions does this validation most directly enforce?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Timeliness and Accuracy — schema validation confirms records are current and match real-world state</li>
+<li>Completeness and Validity — schema validation confirms required fields are present and values conform to defined types and constraints</li>
+<li>Consistency and Fitness for Purpose — schema validation ensures records align with data from other systems and meet operational needs</li>
+<li>Data Lineage and Accuracy — schema validation traces data origins and confirms values are factually correct</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. JSON Schema validation enforces structural rules: required properties must be present (Completeness) and values must match their defined data types, formats, and allowed value sets (Validity). For example, a schema can require that <code>hostname</code> is a non-empty string, <code>cpu_count</code> is a positive integer, and <code>environment</code> is one of ["prod", "staging", "dev"]. What schema validation cannot enforce is whether the values are factually accurate, current, or consistent with data from other sources—those dimensions require additional validation logic beyond schema conformance.</p>
+<p><strong>Concept Tested:</strong> Schema Validation / JSON Schema</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../09-query-performance-and-real-time-ops/" class="md-footer__link md-footer__link--next" aria-label="Next: Content">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>

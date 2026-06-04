@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/12-digital-transformation-and-advanced-topics/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../../learning-graph/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/12-digital-transformation-and-advanced-topics/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/12-digital-transformation-and-advanced-topics/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/12-digital-transformation-and-advanced-topics/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-digital-transformation-and-advanced-topics" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-graph-theory-and-database-foundations/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-graph-database-technologies/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-data-quality-and-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../10-observability-and-automated-discovery/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../11-compliance-risk-and-security/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_13" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_13" id="__nav_4_13_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_13_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_13">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 12 - Digital Transformation and Advanced Topics
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-a-cio-must-justify-an-it-management-graph-initiative-to-the-board-which-element-of-the-business-case-most-effectively-demonstrates-strategic-value-beyond-immediate-cost-savings" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. A CIO must justify an IT management graph initiative to the board. Which element of the business case most effectively demonstrates strategic value beyond immediate cost savings?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-when-evaluating-vendor-platforms-like-servicenow-dynatrace-and-atlassian-for-it-management-capabilities-what-is-the-most-critical-risk-that-organizations-must-assess-in-the-build-vs-buy-decision-for-a-graph-based-cmdb" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. When evaluating vendor platforms like ServiceNow, Dynatrace, and Atlassian for IT management capabilities, what is the most critical risk that organizations must assess in the build vs. buy decision for a graph-based CMDB?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-total-cost-of-ownership-tco-analysis-for-an-it-management-graph-platform-must-account-for-which-category-of-costs-that-organizations-most-commonly-underestimate" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Total Cost of Ownership (TCO) analysis for an IT management graph platform must account for which category of costs that organizations most commonly underestimate?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-an-organization-is-migrating-from-a-legacy-relational-cmdb-to-a-graph-based-platform-during-legacy-migration-planning-what-is-the-most-important-analysis-to-perform-before-choosing-a-data-migration-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. An organization is migrating from a legacy relational CMDB to a graph-based platform. During legacy migration planning, what is the most important analysis to perform before choosing a data migration approach?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-system-cutover-is-the-moment-when-live-traffic-switches-from-the-legacy-cmdb-to-the-new-graph-based-platform-which-cutover-strategy-best-minimizes-risk-for-a-mission-critical-it-management-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. System cutover is the moment when live traffic switches from the legacy CMDB to the new graph-based platform. Which cutover strategy best minimizes risk for a mission-critical IT management system?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-ai-assisted-curation-is-applied-to-an-it-management-graph-to-help-maintain-data-quality-which-specific-capability-distinguishes-ai-assisted-curation-from-rule-based-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. AI-assisted curation is applied to an IT management graph to help maintain data quality. Which specific capability distinguishes AI-assisted curation from rule-based validation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-graph-rag-retrieval-augmented-generation-combines-graph-database-traversal-with-large-language-model-llm-capabilities-what-operational-problem-does-this-combination-solve-that-neither-technology-solves-alone" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Graph RAG (Retrieval-Augmented Generation) combines graph database traversal with large language model (LLM) capabilities. What operational problem does this combination solve that neither technology solves alone?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-an-enterprise-architect-evaluates-the-roi-of-migrating-from-a-legacy-cmdb-to-a-graph-based-it-management-platform-which-benefit-category-typically-delivers-the-highest-measurable-roi-in-the-first-year-of-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. An enterprise architect evaluates the ROI of migrating from a legacy CMDB to a graph-based IT management platform. Which benefit category typically delivers the highest measurable ROI in the first year of operation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-it-modernization-programs-frequently-encounter-a-chicken-and-egg-problem-when-migrating-to-graph-based-management-which-challenge-best-describes-this-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. IT modernization programs frequently encounter a "chicken and egg" problem when migrating to graph-based management. Which challenge best describes this problem?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-digital-transformation-in-it-management-is-characterized-by-the-shift-from-managing-configurations-to-understanding-relationships-which-organizational-change-best-reflects-this-shift-in-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Digital transformation in IT management is characterized by the shift from managing configurations to understanding relationships. Which organizational change best reflects this shift in practice?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-a-cio-must-justify-an-it-management-graph-initiative-to-the-board-which-element-of-the-business-case-most-effectively-demonstrates-strategic-value-beyond-immediate-cost-savings" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. A CIO must justify an IT management graph initiative to the board. Which element of the business case most effectively demonstrates strategic value beyond immediate cost savings?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-when-evaluating-vendor-platforms-like-servicenow-dynatrace-and-atlassian-for-it-management-capabilities-what-is-the-most-critical-risk-that-organizations-must-assess-in-the-build-vs-buy-decision-for-a-graph-based-cmdb" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. When evaluating vendor platforms like ServiceNow, Dynatrace, and Atlassian for IT management capabilities, what is the most critical risk that organizations must assess in the build vs. buy decision for a graph-based CMDB?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-total-cost-of-ownership-tco-analysis-for-an-it-management-graph-platform-must-account-for-which-category-of-costs-that-organizations-most-commonly-underestimate" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Total Cost of Ownership (TCO) analysis for an IT management graph platform must account for which category of costs that organizations most commonly underestimate?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-an-organization-is-migrating-from-a-legacy-relational-cmdb-to-a-graph-based-platform-during-legacy-migration-planning-what-is-the-most-important-analysis-to-perform-before-choosing-a-data-migration-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. An organization is migrating from a legacy relational CMDB to a graph-based platform. During legacy migration planning, what is the most important analysis to perform before choosing a data migration approach?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-system-cutover-is-the-moment-when-live-traffic-switches-from-the-legacy-cmdb-to-the-new-graph-based-platform-which-cutover-strategy-best-minimizes-risk-for-a-mission-critical-it-management-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. System cutover is the moment when live traffic switches from the legacy CMDB to the new graph-based platform. Which cutover strategy best minimizes risk for a mission-critical IT management system?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-ai-assisted-curation-is-applied-to-an-it-management-graph-to-help-maintain-data-quality-which-specific-capability-distinguishes-ai-assisted-curation-from-rule-based-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. AI-assisted curation is applied to an IT management graph to help maintain data quality. Which specific capability distinguishes AI-assisted curation from rule-based validation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-graph-rag-retrieval-augmented-generation-combines-graph-database-traversal-with-large-language-model-llm-capabilities-what-operational-problem-does-this-combination-solve-that-neither-technology-solves-alone" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Graph RAG (Retrieval-Augmented Generation) combines graph database traversal with large language model (LLM) capabilities. What operational problem does this combination solve that neither technology solves alone?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-an-enterprise-architect-evaluates-the-roi-of-migrating-from-a-legacy-cmdb-to-a-graph-based-it-management-platform-which-benefit-category-typically-delivers-the-highest-measurable-roi-in-the-first-year-of-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. An enterprise architect evaluates the ROI of migrating from a legacy CMDB to a graph-based IT management platform. Which benefit category typically delivers the highest measurable ROI in the first year of operation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-it-modernization-programs-frequently-encounter-a-chicken-and-egg-problem-when-migrating-to-graph-based-management-which-challenge-best-describes-this-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. IT modernization programs frequently encounter a "chicken and egg" problem when migrating to graph-based management. Which challenge best describes this problem?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-digital-transformation-in-it-management-is-characterized-by-the-shift-from-managing-configurations-to-understanding-relationships-which-organizational-change-best-reflects-this-shift-in-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Digital transformation in IT management is characterized by the shift from managing configurations to understanding relationships. Which organizational change best reflects this shift in practice?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/12-digital-transformation-and-advanced-topics/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-digital-transformation-and-advanced-topics">Quiz: Digital Transformation and Advanced Topics</h1>
+<p>Test your understanding of IT modernization, vendor evaluation, build vs. buy decisions, TCO/ROI, migration strategy, and AI-enhanced graph capabilities with these review questions.</p>
+<hr />
+<h4 id="1-a-cio-must-justify-an-it-management-graph-initiative-to-the-board-which-element-of-the-business-case-most-effectively-demonstrates-strategic-value-beyond-immediate-cost-savings">1. A CIO must justify an IT management graph initiative to the board. Which element of the business case most effectively demonstrates strategic value beyond immediate cost savings?</h4>
+<div class="upper-alpha">
+<ol>
+<li>A detailed breakdown of the software licensing costs for the selected graph database platform compared to the incumbent CMDB vendor's annual maintenance fees</li>
+<li>Quantified risk reduction—showing the average cost of a P1 outage caused by stale CMDB data, the frequency of such incidents, and the projected reduction in incident frequency after implementing automated discovery</li>
+<li>A technical architecture diagram demonstrating that the graph database schema is more flexible than the relational schema used by the incumbent CMDB</li>
+<li>A staffing analysis showing that the graph platform requires fewer database administrators than the current CMDB, reducing headcount costs</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. A compelling business case translates technical capabilities into business outcomes expressed in financial terms. Board members do not make decisions based on schema flexibility or headcount efficiency—they respond to risk and return. Quantifying the current cost of incidents caused by inadequate dependency visibility (number of incidents × average cost per incident) and projecting a reduction in that cost provides a direct financial justification. This approach also establishes measurable success criteria that the initiative can be held accountable to, which strengthens the case beyond a technology preference narrative.</p>
+<p><strong>Concept Tested:</strong> Business Case / Return on Investment</p>
+</details>
+<hr />
+<h4 id="2-when-evaluating-vendor-platforms-like-servicenow-dynatrace-and-atlassian-for-it-management-capabilities-what-is-the-most-critical-risk-that-organizations-must-assess-in-the-build-vs-buy-decision-for-a-graph-based-cmdb">2. When evaluating vendor platforms like ServiceNow, Dynatrace, and Atlassian for IT management capabilities, what is the most critical risk that organizations must assess in the build vs. buy decision for a graph-based CMDB?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The risk that the vendor's product roadmap will add graph database features in the next release, making the current selection decision premature</li>
+<li>The risk that proprietary vendor data models and APIs will create long-term lock-in, making it expensive to switch vendors or integrate with specialized graph tools if requirements evolve</li>
+<li>The risk that vendor platforms do not support the Cypher query language, requiring staff to learn the vendor's proprietary query syntax instead</li>
+<li>The risk that the vendor's cloud infrastructure will experience downtime that prevents access to the IT management graph during production incidents</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Vendor lock-in is the defining long-term risk in enterprise platform decisions. When a vendor's data model is proprietary, your organization's ability to export, migrate, or query data depends on that vendor's APIs and pricing. If the vendor discontinues a product, raises prices, or changes the data model, migration costs can be enormous. This risk is especially acute for IT management graphs where the relationship model is the primary asset—if that model is locked inside a vendor's proprietary schema, the investment in building those relationships is effectively held hostage. Evaluating data portability, open standards support, and API flexibility is essential before committing.</p>
+<p><strong>Concept Tested:</strong> Vendor Evaluation / Build vs Buy / Vendor Management</p>
+</details>
+<hr />
+<h4 id="3-total-cost-of-ownership-tco-analysis-for-an-it-management-graph-platform-must-account-for-which-category-of-costs-that-organizations-most-commonly-underestimate">3. Total Cost of Ownership (TCO) analysis for an IT management graph platform must account for which category of costs that organizations most commonly underestimate?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Initial software licensing fees, which vendors typically quote as the primary cost but which represent only a fraction of the true implementation investment</li>
+<li>Ongoing data quality maintenance—the continuous cost of resolving discovery conflicts, validating automated graph updates, and training personnel to maintain graph accuracy as the infrastructure evolves</li>
+<li>Hardware procurement for the graph database servers, which must be sized for peak query load rather than average load</li>
+<li>Network bandwidth costs for transmitting telemetry data from discovery agents to the central graph database</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. The most common TCO underestimation in IT management graph projects is the ongoing operational cost of maintaining data quality. Initial deployment cost (licensing, implementation, training) is visible and planned. What surprises organizations is the continuous investment required: discovery tool conflicts that create duplicate nodes, relationship data that becomes stale when infrastructure changes outpace discovery, data steward time spent validating automated updates, and the process changes needed to ensure new systems are included in discovery scope. Without budgeting for these ongoing costs, organizations find their graph accuracy degrading within months of deployment, undermining the business case.</p>
+<p><strong>Concept Tested:</strong> Total Cost of Ownership / TCO</p>
+</details>
+<hr />
+<h4 id="4-an-organization-is-migrating-from-a-legacy-relational-cmdb-to-a-graph-based-platform-during-legacy-migration-planning-what-is-the-most-important-analysis-to-perform-before-choosing-a-data-migration-approach">4. An organization is migrating from a legacy relational CMDB to a graph-based platform. During legacy migration planning, what is the most important analysis to perform before choosing a data migration approach?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Benchmark the graph database's query performance against the CMDB's query performance to validate that the new platform will meet the latency requirements before migrating any data</li>
+<li>Assess data quality in the legacy CMDB—because migrating inaccurate, incomplete, or outdated records directly into the graph will propagate existing quality problems into the new platform, undermining the business case</li>
+<li>Negotiate software license pricing for the new graph platform before committing to a migration timeline, since licensing costs affect the ROI calculation</li>
+<li>Survey end users about their preferred dashboard interface for the new platform to ensure the migration project includes appropriate UX customization work</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. A legacy CMDB migration is a unique opportunity to either fix or perpetuate existing data quality problems. If the CMDB contains 40% stale records, duplicate configuration items, and broken relationships—a common state for manually maintained CMDBs—migrating that data directly into the graph produces a stale, inaccurate graph from day one. The correct approach is to treat migration as a data quality project: profile existing data, define quality thresholds for migration eligibility, enrich records from authoritative sources before migrating, and use automated discovery to fill gaps. "Garbage in, garbage out" is the fundamental risk of skipping this analysis.</p>
+<p><strong>Concept Tested:</strong> Legacy Migration / Data Migration / Migration Strategy</p>
+</details>
+<hr />
+<h4 id="5-system-cutover-is-the-moment-when-live-traffic-switches-from-the-legacy-cmdb-to-the-new-graph-based-platform-which-cutover-strategy-best-minimizes-risk-for-a-mission-critical-it-management-system">5. System cutover is the moment when live traffic switches from the legacy CMDB to the new graph-based platform. Which cutover strategy best minimizes risk for a mission-critical IT management system?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Big-bang cutover — switching all users and systems to the new platform simultaneously on a planned date, minimizing the duration of parallel operation and its associated overhead</li>
+<li>Parallel operation with gradual traffic migration — running both systems simultaneously, routing specific use cases to the graph platform while maintaining the CMDB for others, until the graph has proven reliability across all use cases</li>
+<li>Immediate decommission of the legacy CMDB upon graph platform go-live, since maintaining two systems creates data consistency risks that outweigh the benefit of a fallback option</li>
+<li>Cutover during peak business hours to maximize the number of users available to report issues immediately, enabling faster problem identification and resolution</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Parallel operation is the risk-appropriate strategy for mission-critical IT management transitions. By running both systems simultaneously and gradually routing more use cases to the new platform, the organization can validate graph accuracy against the known-good CMDB, identify integration gaps before they cause incidents, and maintain a fallback option if critical issues emerge. Big-bang cutover (option A) concentrates all risk into a single event with no fallback. Immediate decommission (option C) eliminates the safety net. Cutting over at peak hours (option D) maximizes user impact if problems occur.</p>
+<p><strong>Concept Tested:</strong> System Cutover / Migration Strategy</p>
+</details>
+<hr />
+<h4 id="6-ai-assisted-curation-is-applied-to-an-it-management-graph-to-help-maintain-data-quality-which-specific-capability-distinguishes-ai-assisted-curation-from-rule-based-validation">6. AI-assisted curation is applied to an IT management graph to help maintain data quality. Which specific capability distinguishes AI-assisted curation from rule-based validation?</h4>
+<div class="upper-alpha">
+<ol>
+<li>AI-assisted curation enforces predefined JSON Schema rules that prevent non-conforming records from entering the graph, while rule-based validation relies on human review of each incoming record</li>
+<li>AI-assisted curation can identify anomalous patterns—such as a node whose properties are statistically inconsistent with similar nodes, or a relationship that is unusual given the graph's historical patterns—that no predefined rule was written to catch</li>
+<li>AI-assisted curation automatically generates compliance reports by classifying graph nodes against regulatory frameworks without requiring human configuration of compliance rules</li>
+<li>AI-assisted curation processes graph updates faster than rule-based validation by using parallel GPU processing, enabling real-time validation of high-volume discovery data</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Rule-based validation is powerful for known quality issues: schemas can reject missing required fields, validators can flag values outside defined ranges. But rule-based systems can only catch violations that someone anticipated and wrote a rule for. AI-assisted curation adds the ability to detect previously unknown quality issues by learning normal patterns from the graph. If every database node of type "PostgreSQL" has a <code>version</code> property but a new node appears without one, AI can flag this as anomalous even if no explicit rule requires it. Similarly, if a relationship type appears between node types that have never previously been connected that way, AI can surface it for human review—catching novel data quality issues before they propagate.</p>
+<p><strong>Concept Tested:</strong> Artificial Intelligence / Machine Learning</p>
+</details>
+<hr />
+<h4 id="7-graph-rag-retrieval-augmented-generation-combines-graph-database-traversal-with-large-language-model-llm-capabilities-what-operational-problem-does-this-combination-solve-that-neither-technology-solves-alone">7. Graph RAG (Retrieval-Augmented Generation) combines graph database traversal with large language model (LLM) capabilities. What operational problem does this combination solve that neither technology solves alone?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Graph RAG enables the graph database to store natural language documentation alongside structured nodes, replacing the need for separate knowledge management systems</li>
+<li>Graph RAG allows operations teams to query complex IT relationships using natural language questions, with the LLM generating Cypher queries and interpreting graph traversal results into human-readable explanations—without requiring query language expertise</li>
+<li>Graph RAG reduces graph database storage requirements by using LLM compression to encode node properties as dense vector embeddings instead of discrete property values</li>
+<li>Graph RAG automatically generates unit tests for Cypher queries by using the LLM to predict expected query results based on the graph schema definition</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Graph databases are powerful but require query language expertise (Cypher, Gremlin) to leverage. This creates a skills barrier: the engineers who understand the IT estate may not know Cypher, and Cypher experts may not understand the operational context needed to formulate useful queries. Graph RAG bridges this gap by using an LLM to translate natural language questions ("What services would be affected if we take down the Oracle database in the Chicago data center this weekend?") into graph traversal queries, execute them, and return human-readable answers with explanations. This democratizes access to graph intelligence across operations, management, and compliance teams who cannot write Cypher.</p>
+<p><strong>Concept Tested:</strong> Artificial Intelligence / Machine Learning</p>
+</details>
+<hr />
+<h4 id="8-an-enterprise-architect-evaluates-the-roi-of-migrating-from-a-legacy-cmdb-to-a-graph-based-it-management-platform-which-benefit-category-typically-delivers-the-highest-measurable-roi-in-the-first-year-of-operation">8. An enterprise architect evaluates the ROI of migrating from a legacy CMDB to a graph-based IT management platform. Which benefit category typically delivers the highest measurable ROI in the first year of operation?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Reduced database administration costs from decommissioning the legacy CMDB infrastructure and eliminating its associated software licensing fees</li>
+<li>Incident response acceleration—the reduction in mean time to resolve (MTTR) for P1/P2 incidents enabled by real-time blast radius analysis and dependency traversal, quantified as avoided downtime cost</li>
+<li>Improved developer productivity from the graph platform's modern API, which reduces the time developers spend querying infrastructure data for deployment planning</li>
+<li>Compliance cost reduction from eliminating manual audit preparation work, quantified as the reduced hours spent by compliance analysts preparing evidence for annual regulatory audits</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. MTTR reduction on high-severity incidents delivers disproportionate ROI because the cost of P1/P2 incidents is enormous. If a P1 incident costs $100,000 per hour in lost revenue and response costs, and the graph enables resolution 2 hours faster than the legacy CMDB, that single incident delivers $200,000 in ROI. Organizations that experience even a handful of major incidents per year find that MTTR improvement alone justifies the investment. This benefit is also directly measurable—incident duration is logged in ITSM systems—making it the strongest quantitative evidence in an ROI calculation.</p>
+<p><strong>Concept Tested:</strong> Return on Investment / ROI / Business Case</p>
+</details>
+<hr />
+<h4 id="9-it-modernization-programs-frequently-encounter-a-chicken-and-egg-problem-when-migrating-to-graph-based-management-which-challenge-best-describes-this-problem">9. IT modernization programs frequently encounter a "chicken and egg" problem when migrating to graph-based management. Which challenge best describes this problem?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The graph database cannot be configured until all configuration items have been imported from the legacy CMDB, but the legacy CMDB data quality is too poor to import without remediation that requires the graph tools not yet available</li>
+<li>Graph traversal queries cannot be written until the Cypher query language is learned, but the organization cannot justify the training investment until the graph database is operational and producing value</li>
+<li>Automated discovery cannot be deployed until network security policies are updated, but network security policy updates require change management approval that cannot be obtained without demonstrating the business value of automated discovery</li>
+<li>The new graph platform cannot be licensed until the legacy CMDB is decommissioned to free budget, but the legacy CMDB cannot be decommissioned until the graph platform is operational and verified accurate</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>D</strong>. The classic IT modernization funding paradox: the business case for the new platform requires decommissioning the legacy system to free up budget, but the legacy system cannot safely be decommissioned until the new platform is proven. This creates a period of double-cost—running both systems simultaneously—that requires upfront funding commitment. Successful programs address this by staging decommission, finding interim cost offsets, or securing executive sponsorship for the transition investment period. Failing to anticipate this creates a funding gap that stalls migration projects in their parallel operation phase indefinitely.</p>
+<p><strong>Concept Tested:</strong> Legacy Migration / Migration Strategy / IT Modernization</p>
+</details>
+<hr />
+<h4 id="10-digital-transformation-in-it-management-is-characterized-by-the-shift-from-managing-configurations-to-understanding-relationships-which-organizational-change-best-reflects-this-shift-in-practice">10. Digital transformation in IT management is characterized by the shift from managing configurations to understanding relationships. Which organizational change best reflects this shift in practice?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Replacing manual spreadsheet inventories with an automated relational CMDB that enforces data entry standards and provides structured reporting on configuration item counts by category</li>
+<li>Restructuring the IT operations team around incident response playbooks that reference configuration item records in the CMDB rather than relying on individual engineer knowledge</li>
+<li>Retraining operations, architecture, and compliance teams to query the IT management graph for dependency context before making decisions—embedding graph-based impact analysis into change management, incident response, and portfolio rationalization processes</li>
+<li>Consolidating the network operations center (NOC) and service desk into a single team that shares access to both the graph platform and the legacy CMDB during the transition period</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Technology adoption alone does not constitute digital transformation—behavior change does. The shift from "managing configurations" to "understanding relationships" is realized when engineers instinctively ask "what depends on this?" before making changes, when incident commanders query blast radius before escalating, and when portfolio decisions are made with full dependency context rather than isolated cost/value assessments. This requires retraining, process redesign, and leadership reinforcement across multiple teams. Organizations that deploy the graph platform without embedding it into decision workflows find it becomes another underused tool rather than a transformative capability.</p>
+<p><strong>Concept Tested:</strong> Digital Transformation / IT Modernization</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../../learning-graph/" class="md-footer__link md-footer__link--next" aria-label="Next: Introduction">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Introduction
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>

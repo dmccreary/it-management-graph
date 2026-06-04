@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/05-graph-database-technologies/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../06-graph-traversal-and-dependency-analysis/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/05-graph-database-technologies/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/05-graph-database-technologies/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/05-graph-database-technologies/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-graph-database-technologies-and-query-languages" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-graph-theory-and-database-foundations/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 5 - Graph Database Technologies and Query Languages
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-is-the-key-architectural-feature-of-native-graph-storage-that-enables-constant-time-o1-traversal-performance-per-hop" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. What is the key architectural feature of native graph storage that enables constant-time O(1) traversal performance per hop?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-graph-layer-built-on-top-of-a-relational-database-is-likely-to-exhibit-which-performance-characteristic-when-executing-6-hop-dependency-traversals" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. A graph layer built on top of a relational database is likely to exhibit which performance characteristic when executing 6-hop dependency traversals?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-in-cypher-query-language-what-does-the-pattern-appapplication-depends_on15-dbdatabase-specify" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. In Cypher query language, what does the pattern (app:Application)-[:DEPENDS_ON*1..5]-&gt;(db:Database) specify?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-does-cycle-detection-in-a-directed-it-dependency-graph-reveal-and-why-is-it-architecturally-significant" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. What does cycle detection in a directed IT dependency graph reveal, and why is it architecturally significant?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-which-cypher-clause-is-used-to-describe-the-graph-pattern-you-want-to-find-similar-to-how-sqls-from-and-join-clauses-specify-which-tables-to-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Which Cypher clause is used to describe the graph pattern you want to find, similar to how SQL's FROM and JOIN clauses specify which tables to access?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-neo4j-is-described-as-having-a-significant-limitation-in-its-community-edition-compared-to-enterprise-edition-what-is-that-limitation" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Neo4j is described as having a significant limitation in its Community Edition compared to Enterprise Edition. What is that limitation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-what-is-pattern-matching-in-the-context-of-graph-queries-and-how-does-it-differ-from-sqls-approach-to-querying-related-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. What is pattern matching in the context of graph queries, and how does it differ from SQL's approach to querying related data?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-a-cypher-query-uses-shortestpathstartbusinessservice-supportsdepends_onhosted_on-endserver-what-does-the-operator-do-in-this-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. A Cypher query uses shortestPath((start:BusinessService)-[:SUPPORTS|DEPENDS_ON|HOSTED_ON*]-&gt;(end:Server)). What does the | operator do in this context?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-which-of-the-following-graph-query-capabilities-would-be-most-difficult-to-replicate-in-sql-without-recursive-common-table-expressions" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Which of the following graph query capabilities would be most difficult to replicate in SQL without recursive common table expressions?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-a-cypher-query-fragment-reads-match-aapplication-depdepends_on-criticality-high-bapplication-what-does-enclosing-the-relationship-in-square-brackets-with-a-variable-name-dep-allow-you-to-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. A Cypher query fragment reads MATCH (a:Application)-[dep:DEPENDS_ON {criticality: "HIGH"}]-&gt;(b:Application). What does enclosing the relationship in square brackets with a variable name dep allow you to do?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-data-quality-and-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../10-observability-and-automated-discovery/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../11-compliance-risk-and-security/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../12-digital-transformation-and-advanced-topics/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-is-the-key-architectural-feature-of-native-graph-storage-that-enables-constant-time-o1-traversal-performance-per-hop" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. What is the key architectural feature of native graph storage that enables constant-time O(1) traversal performance per hop?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-graph-layer-built-on-top-of-a-relational-database-is-likely-to-exhibit-which-performance-characteristic-when-executing-6-hop-dependency-traversals" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. A graph layer built on top of a relational database is likely to exhibit which performance characteristic when executing 6-hop dependency traversals?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-in-cypher-query-language-what-does-the-pattern-appapplication-depends_on15-dbdatabase-specify" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. In Cypher query language, what does the pattern (app:Application)-[:DEPENDS_ON*1..5]-&gt;(db:Database) specify?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-does-cycle-detection-in-a-directed-it-dependency-graph-reveal-and-why-is-it-architecturally-significant" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. What does cycle detection in a directed IT dependency graph reveal, and why is it architecturally significant?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-which-cypher-clause-is-used-to-describe-the-graph-pattern-you-want-to-find-similar-to-how-sqls-from-and-join-clauses-specify-which-tables-to-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Which Cypher clause is used to describe the graph pattern you want to find, similar to how SQL's FROM and JOIN clauses specify which tables to access?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-neo4j-is-described-as-having-a-significant-limitation-in-its-community-edition-compared-to-enterprise-edition-what-is-that-limitation" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Neo4j is described as having a significant limitation in its Community Edition compared to Enterprise Edition. What is that limitation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-what-is-pattern-matching-in-the-context-of-graph-queries-and-how-does-it-differ-from-sqls-approach-to-querying-related-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. What is pattern matching in the context of graph queries, and how does it differ from SQL's approach to querying related data?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-a-cypher-query-uses-shortestpathstartbusinessservice-supportsdepends_onhosted_on-endserver-what-does-the-operator-do-in-this-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. A Cypher query uses shortestPath((start:BusinessService)-[:SUPPORTS|DEPENDS_ON|HOSTED_ON*]-&gt;(end:Server)). What does the | operator do in this context?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-which-of-the-following-graph-query-capabilities-would-be-most-difficult-to-replicate-in-sql-without-recursive-common-table-expressions" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Which of the following graph query capabilities would be most difficult to replicate in SQL without recursive common table expressions?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-a-cypher-query-fragment-reads-match-aapplication-depdepends_on-criticality-high-bapplication-what-does-enclosing-the-relationship-in-square-brackets-with-a-variable-name-dep-allow-you-to-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. A Cypher query fragment reads MATCH (a:Application)-[dep:DEPENDS_ON {criticality: "HIGH"}]-&gt;(b:Application). What does enclosing the relationship in square brackets with a variable name dep allow you to do?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/05-graph-database-technologies/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-graph-database-technologies-and-query-languages">Quiz: Graph Database Technologies and Query Languages</h1>
+<p>Test your understanding of native graph storage, Cypher query language, cycle detection, and pattern matching with these review questions.</p>
+<hr />
+<h4 id="1-what-is-the-key-architectural-feature-of-native-graph-storage-that-enables-constant-time-o1-traversal-performance-per-hop">1. What is the key architectural feature of native graph storage that enables constant-time O(1) traversal performance per hop?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Native graph databases cache all traversal results in memory so repeated queries never touch disk</li>
+<li>Native graph databases use index-free adjacency, storing direct pointers from each node to its connected neighbors</li>
+<li>Native graph databases compress relationship data into bitmaps that can be scanned faster than relational indexes</li>
+<li>Native graph databases partition data by relationship type so each traversal only scans a single partition</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Index-free adjacency is the defining architectural characteristic of native graph storage. Each node physically stores direct references (pointers) to its neighboring nodes. Traversing from one node to the next means following a memory pointer—a constant-time operation regardless of the total graph size. This is fundamentally different from a graph layer on a relational database, which must perform index lookups or table scans at every traversal step.</p>
+<p><strong>Concept Tested:</strong> Native Graph Storage</p>
+</details>
+<hr />
+<h4 id="2-a-graph-layer-built-on-top-of-a-relational-database-is-likely-to-exhibit-which-performance-characteristic-when-executing-6-hop-dependency-traversals">2. A graph layer built on top of a relational database is likely to exhibit which performance characteristic when executing 6-hop dependency traversals?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Performance equivalent to a native graph database because graph layers add query planning that compensates for underlying storage</li>
+<li>Slightly slower than native graph databases but still completing within acceptable response times for operational use cases</li>
+<li>Performance similar to the relational database's multi-hop JOIN behavior, degrading exponentially with each additional hop</li>
+<li>Faster than native graph databases because relational indexes are more optimized than graph adjacency pointers</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. A graph layer translates graph traversal operations into the underlying storage system's native operations—SQL JOINs for relational databases. This means the graph layer inherits all the performance characteristics of relational multi-hop queries, including exponential degradation as hop count increases. At 6 hops, the graph layer may time out entirely, while a native graph database completes the same traversal in tens of milliseconds.</p>
+<p><strong>Concept Tested:</strong> Graph Layer</p>
+</details>
+<hr />
+<h4 id="3-in-cypher-query-language-what-does-the-pattern-appapplication-depends_on15-dbdatabase-specify">3. In Cypher query language, what does the pattern <code>(app:Application)-[:DEPENDS_ON*1..5]-&gt;(db:Database)</code> specify?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Find applications that depend on exactly 5 databases connected through a single relationship</li>
+<li>Find paths where one to five DEPENDS_ON relationships connect an Application node to a Database node</li>
+<li>Find the first 5 Application nodes that have DEPENDS_ON relationships pointing toward Database nodes</li>
+<li>Find applications and databases that have been connected for between 1 and 5 years</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. The <code>*1..5</code> notation in Cypher specifies a variable-length path—follow between 1 and 5 DEPENDS_ON relationships to reach the target. This pattern matches both direct dependencies (1 hop) and transitive dependencies up to 5 hops deep. This is one of Cypher's most powerful features for dependency analysis, enabling queries that traverse arbitrary-depth relationship chains without writing separate queries for each hop count.</p>
+<p><strong>Concept Tested:</strong> Cypher Query Language</p>
+</details>
+<hr />
+<h4 id="4-what-does-cycle-detection-in-a-directed-it-dependency-graph-reveal-and-why-is-it-architecturally-significant">4. What does cycle detection in a directed IT dependency graph reveal, and why is it architecturally significant?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Cycle detection identifies the longest dependency chain in the graph, useful for estimating deployment durations</li>
+<li>Cycle detection finds circular dependencies where component A eventually depends on itself, which complicates deployment order and indicates tight coupling</li>
+<li>Cycle detection measures the average number of relationships per node to assess graph density and query complexity</li>
+<li>Cycle detection identifies nodes with no inbound relationships, which are candidates for removal from the dependency model</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Cycle detection identifies circular paths where following directed dependencies eventually returns to the starting node—for example, Service A depends on B, B depends on C, C depends back on A. This creates ambiguity: which component deploys first? Cycles indicate tight coupling that reduces system resilience, complicates change management, and may reveal architectural debt requiring refactoring using patterns like message queues or event-driven interfaces.</p>
+<p><strong>Concept Tested:</strong> Cycle Detection</p>
+</details>
+<hr />
+<h4 id="5-which-cypher-clause-is-used-to-describe-the-graph-pattern-you-want-to-find-similar-to-how-sqls-from-and-join-clauses-specify-which-tables-to-access">5. Which Cypher clause is used to describe the graph pattern you want to find, similar to how SQL's FROM and JOIN clauses specify which tables to access?</h4>
+<div class="upper-alpha">
+<ol>
+<li>RETURN</li>
+<li>WHERE</li>
+<li>MATCH</li>
+<li>WITH</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. The MATCH clause in Cypher is used to describe the graph pattern you want to find. It uses ASCII-art syntax where nodes are represented with parentheses <code>()</code>, relationships with arrows <code>--&gt;</code>, and labels and properties with brackets and curly braces. MATCH is the foundation of most Cypher queries, describing the subgraph pattern to locate in the database before filtering (WHERE), transforming (WITH), or returning (RETURN) results.</p>
+<p><strong>Concept Tested:</strong> Cypher Query Language</p>
+</details>
+<hr />
+<h4 id="6-neo4j-is-described-as-having-a-significant-limitation-in-its-community-edition-compared-to-enterprise-edition-what-is-that-limitation">6. Neo4j is described as having a significant limitation in its Community Edition compared to Enterprise Edition. What is that limitation?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The Community Edition does not support the Cypher query language and requires users to write queries in Java</li>
+<li>The Community Edition limits graphs to a maximum of 10,000 nodes, making it unsuitable for even small IT estates</li>
+<li>The Community Edition runs on a single JVM instance and lacks clustering, making it unsuitable for high-availability production deployments</li>
+<li>The Community Edition only supports undirected graphs and cannot model the directed dependency relationships needed for IT management</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Neo4j Community Edition runs on a single JVM instance without the clustering features available in Enterprise Edition. This means it lacks high availability, horizontal read scalability, and the fault tolerance required for production deployments. The chapter notes that Enterprise Edition licensing can be expensive, making alternatives like MemGraph worth evaluating for production use, while Community Edition remains suitable for pilot projects under approximately one million nodes.</p>
+<p><strong>Concept Tested:</strong> Neo4j</p>
+</details>
+<hr />
+<h4 id="7-what-is-pattern-matching-in-the-context-of-graph-queries-and-how-does-it-differ-from-sqls-approach-to-querying-related-data">7. What is pattern matching in the context of graph queries, and how does it differ from SQL's approach to querying related data?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Pattern matching scans nodes sequentially and applies regular expression filters to property values, similar to SQL's LIKE operator</li>
+<li>Pattern matching describes a subgraph template—a specific configuration of nodes and relationships—and finds all instances of that template in the data, rather than imperatively joining tables</li>
+<li>Pattern matching uses machine learning to predict which nodes are likely to be related based on historical query patterns</li>
+<li>Pattern matching compares two graph snapshots to identify which nodes and relationships have changed between time periods</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Pattern matching in graph queries works by declaring a subgraph template—a description of the structural pattern you want to find—and asking the database to locate all instances of that pattern. This declarative approach differs fundamentally from SQL's imperative join logic, where you specify which tables to combine and how to match rows. Pattern matching expresses queries in terms of graph structure ("find service-depends-on-app-depends-on-unbackedup-db") rather than table operations.</p>
+<p><strong>Concept Tested:</strong> Pattern Matching</p>
+</details>
+<hr />
+<h4 id="8-a-cypher-query-uses-shortestpathstartbusinessservice-supportsdepends_onhosted_on-endserver-what-does-the-operator-do-in-this-context">8. A Cypher query uses <code>shortestPath((start:BusinessService)-[:SUPPORTS|DEPENDS_ON|HOSTED_ON*]-&gt;(end:Server))</code>. What does the <code>|</code> operator do in this context?</h4>
+<div class="upper-alpha">
+<ol>
+<li>It creates an OR condition on node properties, returning results where either node matches the specified label</li>
+<li>It specifies that the traversal must follow exactly one of the listed relationship types per hop, alternating between them</li>
+<li>It allows the traversal to follow any of the listed relationship types (SUPPORTS, DEPENDS_ON, or HOSTED_ON) when moving between nodes</li>
+<li>It filters results to include only the paths that use the most common relationship type found in the database</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. In Cypher, the <code>|</code> operator within a relationship pattern <code>[:TYPE1|TYPE2|TYPE3]</code> means "or"—the traversal can follow any of the listed relationship types when moving from one node to the next. This allows the <code>shortestPath</code> function to traverse through a mixed path of SUPPORTS, DEPENDS_ON, and HOSTED_ON relationships, finding the shortest route through any combination of these relationship types connecting the business service to the server.</p>
+<p><strong>Concept Tested:</strong> Graph Query</p>
+</details>
+<hr />
+<h4 id="9-which-of-the-following-graph-query-capabilities-would-be-most-difficult-to-replicate-in-sql-without-recursive-common-table-expressions">9. Which of the following graph query capabilities would be most difficult to replicate in SQL without recursive common table expressions?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Returning a list of all application names sorted alphabetically</li>
+<li>Counting how many applications are connected to a specific database</li>
+<li>Finding all transitive dependencies of an application to any depth without knowing the maximum depth in advance</li>
+<li>Filtering applications by their deployment environment property value</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Variable-depth traversal—finding all transitive dependencies without knowing the maximum depth—is where graph query languages dramatically outperform SQL. Cypher handles this with <code>DEPENDS_ON*</code> (follow any number of hops) as a single, readable clause. In SQL, this requires recursive CTEs with depth limits and complex loop logic that becomes error-prone and hard to maintain. Simple operations like sorting, counting, and filtering (options A, B, D) are equally straightforward in both SQL and Cypher.</p>
+<p><strong>Concept Tested:</strong> Graph Query</p>
+</details>
+<hr />
+<h4 id="10-a-cypher-query-fragment-reads-match-aapplication-depdepends_on-criticality-high-bapplication-what-does-enclosing-the-relationship-in-square-brackets-with-a-variable-name-dep-allow-you-to-do">10. A Cypher query fragment reads <code>MATCH (a:Application)-[dep:DEPENDS_ON {criticality: "HIGH"}]-&gt;(b:Application)</code>. What does enclosing the relationship in square brackets with a variable name <code>dep</code> allow you to do?</h4>
+<div class="upper-alpha">
+<ol>
+<li>It restricts the traversal to follow only the relationship stored in the first position of the adjacency list</li>
+<li>It binds the relationship to the variable <code>dep</code>, allowing you to return, filter on, or access the relationship's own properties in the query</li>
+<li>It creates a copy of the relationship stored in a temporary variable used only within the WHERE clause</li>
+<li>It forces the query optimizer to use the relationship index rather than the node index when planning the query</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. In Cypher, placing a variable name inside the relationship brackets (like <code>[dep:DEPENDS_ON]</code>) binds that specific relationship instance to the variable <code>dep</code>. This allows you to reference the relationship's properties (e.g., <code>dep.last_tested</code>, <code>dep.criticality</code>) in WHERE clauses, RETURN statements, or aggregation functions later in the query. Without the variable, you can still filter on relationship type and label properties using <code>{criticality: "HIGH"}</code>, but you cannot refer to the relationship itself elsewhere in the query.</p>
+<p><strong>Concept Tested:</strong> Cypher Query Language</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-footer__link md-footer__link--next" aria-label="Next: Content">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>

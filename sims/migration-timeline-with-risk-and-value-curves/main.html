@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Migration Timeline with Risk and Value Curves</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+        }
+        #container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 12px;
+            background: white;
+        }
+        h1 {
+            font-size: 17px;
+            margin-bottom: 6px;
+            color: #1a3a6c;
+            text-align: center;
+        }
+        #chart-wrapper {
+            position: relative;
+            width: 100%;
+            height: 430px;
+        }
+        #milestones {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            justify-content: center;
+        }
+        .milestone-badge {
+            background: #1a3a6c;
+            color: #fff;
+            font-size: 11px;
+            padding: 3px 8px;
+            border-radius: 12px;
+        }
+        .phase-legend {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            margin-top: 8px;
+            flex-wrap: wrap;
+            font-size: 11px;
+        }
+        .phase-item { display: flex; align-items: center; gap: 4px; }
+        .phase-dot { width: 12px; height: 12px; border-radius: 2px; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>IT Management Graph Migration: Risk, Value &amp; Timeline</h1>
+        <div id="chart-wrapper">
+            <canvas id="chart"></canvas>
+        </div>
+        <div class="phase-legend">
+            <div class="phase-item"><div class="phase-dot" style="background:rgba(33,150,243,0.25)"></div>Phase 1: Parallel Op (0-6m)</div>
+            <div class="phase-item"><div class="phase-dot" style="background:rgba(255,193,7,0.25)"></div>Phase 2: Selective Mgr (6-14m)</div>
+            <div class="phase-item"><div class="phase-dot" style="background:rgba(255,87,34,0.25)"></div>Phase 3: Critical Mgr (14-20m)</div>
+            <div class="phase-item"><div class="phase-dot" style="background:rgba(76,175,80,0.25)"></div>Phase 4: Decommission (20-24m)</div>
+        </div>
+        <div id="milestones">
+            <span class="milestone-badge">M3: Data Validation Complete</span>
+            <span class="milestone-badge">M8: First Critical Process Migrated</span>
+            <span class="milestone-badge">M14: Legacy No Longer Primary</span>
+            <span class="milestone-badge">M20: Legacy Read-Only</span>
+            <span class="milestone-badge">M24: Legacy Decommissioned</span>
+        </div>
+    </div>
+    <script src="migration-timeline-with-risk-and-value-curves.js"></script>
+</body>
+</html>

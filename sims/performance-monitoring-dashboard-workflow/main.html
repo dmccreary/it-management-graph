@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Performance Monitoring Dashboard Workflow</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 12px;
+            background: white;
+        }
+        h1 { font-size: 17px; color: #1a3a6c; text-align: center; margin-bottom: 4px; }
+        .subtitle { font-size: 12px; color: #6c757d; text-align: center; margin-bottom: 10px; }
+        #diagram-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 12px;
+            background: #fff;
+            min-height: 480px;
+        }
+        #diagram-wrapper .mermaid {
+            display: flex;
+            justify-content: center;
+        }
+        #tip-panel {
+            margin-top: 10px;
+            padding: 10px 14px;
+            background: #e8f5e9;
+            border-left: 4px solid #4CAF50;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+        #tip-panel strong { color: #2e7d32; }
+        .stage-legend {
+            display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-size: 11px; justify-content: center;
+        }
+        .stage-item { display: flex; align-items: center; gap: 4px; }
+        .stage-dot { width: 12px; height: 12px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Performance Monitoring Dashboard Workflow</h1>
+        <p class="subtitle">Continuous improvement cycle for IT management graph query performance</p>
+        <div id="diagram-wrapper">
+            <div class="mermaid">
+flowchart TD
+    A["📋 STAGE 1: BASELINE\nMeasure Initial Performance\np50, p95, p99 latency\nDocument Query Patterns"] --> B
+
+    B["📊 STAGE 2: MONITORING SETUP\nDeploy Prometheus + Grafana\nConfigure Alert Thresholds\np95 > 100ms = WARNING\np95 > 500ms = CRITICAL\nEnable Slow Query Logging"] --> C
+
+    C["👁️ STAGE 3: CONTINUOUS MONITORING\nCollect Metrics Every 10-60s\nTrack Daily/Weekly Trends\nMonitor Graph Size Growth"] --> D
+
+    D{{"Performance\nAcceptable?"}}
+
+    D -- "✅ Yes" --> C
+    D -- "❌ No" --> E
+
+    E["🔍 STAGE 4: INVESTIGATION\nAnalyze Slow Query Logs\nCheck CPU / Memory / Disk I/O\nReview Graph Density & Degree\nIdentify Bottleneck Type"] --> F
+
+    F{{"Root Cause\nIdentified?"}}
+
+    F -- "❌ No" --> G["⚠️ Escalate to\nExpert Review"]
+    G --> E
+    F -- "✅ Yes" --> H
+
+    H{{"Bottleneck\nType?"}}
+
+    H -- "Query Design" --> I1["✏️ Query Optimization\nRewrite inefficient queries\nAdd missing node indexes\nLimit traversal depth"]
+    H -- "Data Model" --> I2["🗄️ Model Optimization\nRefactor high-degree nodes\nAdd reverse relationships\nSplit dense subgraphs"]
+    H -- "Capacity" --> I3["⚡ Capacity Scaling\nVertical: more CPU/RAM\nHorizontal: add cluster nodes\nSSD upgrade for I/O bound"]
+
+    I1 --> J
+    I2 --> J
+    I3 --> J
+
+    J["🚀 Implement Changes\nTest in non-production first\nRollback plan required\nDeploy with monitoring"] --> K
+
+    K["✅ STAGE 6: VALIDATION\nRe-run baseline query suite\nCompare p95 latency to baseline\nVerify SLA requirements met"] --> L
+
+    L{{"Improvement\nSufficient?"}}
+
+    L -- "❌ No" --> E
+    L -- "✅ Yes" --> M
+
+    M["📝 Update Baseline & Document\nRecord new performance baseline\nDocument what worked\nAdd to optimization playbook"] --> C
+
+    style A fill:#1565C0,color:#fff
+    style B fill:#2E7D32,color:#fff
+    style C fill:#F57F17,color:#fff
+    style D fill:#EF6C00,color:#fff
+    style E fill:#BF360C,color:#fff
+    style F fill:#BF360C,color:#fff
+    style G fill:#B71C1C,color:#fff
+    style H fill:#4A148C,color:#fff
+    style I1 fill:#880E4F,color:#fff
+    style I2 fill:#880E4F,color:#fff
+    style I3 fill:#880E4F,color:#fff
+    style J fill:#880E4F,color:#fff
+    style K fill:#1B5E20,color:#fff
+    style L fill:#1B5E20,color:#fff
+    style M fill:#1A237E,color:#fff
+            </div>
+        </div>
+        <div id="tip-panel">
+            <strong>Best Practices:</strong>
+            Most performance issues (85%) stem from poorly designed queries, not the database itself.
+            Always test optimizations in non-production first. Establish baselines during low-load periods.
+            Alert on trends, not just thresholds — gradual degradation is easy to miss.
+        </div>
+        <div class="stage-legend">
+            <div class="stage-item"><div class="stage-dot" style="background:#1565C0"></div>Baseline</div>
+            <div class="stage-item"><div class="stage-dot" style="background:#2E7D32"></div>Setup</div>
+            <div class="stage-item"><div class="stage-dot" style="background:#F57F17"></div>Monitoring</div>
+            <div class="stage-item"><div class="stage-dot" style="background:#BF360C"></div>Investigation</div>
+            <div class="stage-item"><div class="stage-dot" style="background:#880E4F"></div>Optimization</div>
+            <div class="stage-item"><div class="stage-dot" style="background:#1B5E20"></div>Validation</div>
+            <div class="stage-item"><div class="stage-dot" style="background:#1A237E"></div>Document</div>
+        </div>
+    </div>
+    <script src="performance-monitoring-dashboard-workflow.js"></script>
+</body>
+</html>

@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/11-compliance-risk-and-security/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../12-digital-transformation-and-advanced-topics/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/11-compliance-risk-and-security/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/11-compliance-risk-and-security/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/11-compliance-risk-and-security/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-compliance-risk-management-and-security" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-graph-theory-and-database-foundations/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-graph-database-technologies/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-data-quality-and-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../10-observability-and-automated-discovery/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_12" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_12" id="__nav_4_12_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_12_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_12">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 11 - Compliance, Risk Management, and Security
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-why-does-graph-traversal-provide-a-fundamental-advantage-over-multi-table-sql-joins-when-answering-hipaa-compliance-questions-such-as-which-systems-process-electronic-protected-health-information-ephi" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Why does graph traversal provide a fundamental advantage over multi-table SQL joins when answering HIPAA compliance questions such as "Which systems process electronic protected health information (ePHI)?"
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-gdprs-right-to-erasure-right-to-be-forgotten-creates-a-significant-technical-challenge-for-organizations-how-does-an-it-management-graph-enable-organizations-to-respond-to-deletion-requests-effectively" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. GDPR's "right to erasure" (right to be forgotten) creates a significant technical challenge for organizations. How does an IT management graph enable organizations to respond to deletion requests effectively?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-digital-operational-resilience-act-dora-requires-eu-financial-institutions-to-manage-third-party-ict-concentration-risk-which-graph-capability-most-directly-addresses-this-requirement" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. The Digital Operational Resilience Act (DORA) requires EU financial institutions to manage third-party ICT concentration risk. Which graph capability most directly addresses this requirement?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-an-audit-trail-records-the-who-what-when-where-and-why-of-system-activities-why-does-representing-audit-events-as-graph-nodes-connected-to-resource-nodes-provide-advantages-over-storing-audit-logs-in-a-separate-relational-log-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. An audit trail records the "who, what, when, where, and why" of system activities. Why does representing audit events as graph nodes connected to resource nodes provide advantages over storing audit logs in a separate relational log table?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-a-healthcare-organization-generates-a-compliance-report-for-auditors-showing-all-systems-processing-ephi-and-their-associated-security-controls-what-data-quality-property-must-the-it-management-graph-maintain-for-this-evidence-to-remain-credible-over-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. A healthcare organization generates a compliance report for auditors showing all systems processing ePHI and their associated security controls. What data quality property must the IT management graph maintain for this evidence to remain credible over time?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-risk-assessment-methodologies-use-likelihood-and-impact-scores-to-prioritize-risks-how-does-graph-based-risk-modeling-enhance-quantitative-risk-assessment-beyond-what-a-standalone-risk-register-spreadsheet-can-provide" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Risk assessment methodologies use likelihood and impact scores to prioritize risks. How does graph-based risk modeling enhance quantitative risk assessment beyond what a standalone risk register spreadsheet can provide?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-an-organization-applying-rbac-requires-that-employees-who-approve-financial-transactions-cannot-also-audit-those-same-transactions-which-rbac-concept-directly-addresses-this-requirement" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. An organization applying RBAC requires that employees who approve financial transactions cannot also audit those same transactions. Which RBAC concept directly addresses this requirement?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-graph-traversal-can-answer-the-access-control-question-can-user-a-access-resource-b-in-microseconds-what-graph-path-does-a-correctly-modeled-rbac-system-follow-to-answer-this-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Graph traversal can answer the access control question "Can User A access Resource B?" in microseconds. What graph path does a correctly modeled RBAC system follow to answer this question?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-a-security-team-uses-graph-traversal-to-identify-all-users-who-have-access-to-systems-containing-both-personal-data-and-financial-data-simultaneously-why-is-this-query-valuable-from-a-compliance-and-risk-perspective" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. A security team uses graph traversal to identify all users who have access to systems containing both personal data and financial data simultaneously. Why is this query valuable from a compliance and risk perspective?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-an-organization-preparing-for-a-dora-audit-answers-the-question-which-critical-ict-systems-depend-on-third-party-cloud-providers-in-under-one-minute-using-graph-traversal-compared-to-four-weeks-using-manual-spreadsheet-analysis-which-structural-property-of-the-it-management-graph-makes-this-transformation-possible" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. An organization preparing for a DORA audit answers the question "Which critical ICT systems depend on third-party cloud providers?" in under one minute using graph traversal, compared to four weeks using manual spreadsheet analysis. Which structural property of the IT management graph makes this transformation possible?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../12-digital-transformation-and-advanced-topics/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-why-does-graph-traversal-provide-a-fundamental-advantage-over-multi-table-sql-joins-when-answering-hipaa-compliance-questions-such-as-which-systems-process-electronic-protected-health-information-ephi" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Why does graph traversal provide a fundamental advantage over multi-table SQL joins when answering HIPAA compliance questions such as "Which systems process electronic protected health information (ePHI)?"
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-gdprs-right-to-erasure-right-to-be-forgotten-creates-a-significant-technical-challenge-for-organizations-how-does-an-it-management-graph-enable-organizations-to-respond-to-deletion-requests-effectively" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. GDPR's "right to erasure" (right to be forgotten) creates a significant technical challenge for organizations. How does an IT management graph enable organizations to respond to deletion requests effectively?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-digital-operational-resilience-act-dora-requires-eu-financial-institutions-to-manage-third-party-ict-concentration-risk-which-graph-capability-most-directly-addresses-this-requirement" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. The Digital Operational Resilience Act (DORA) requires EU financial institutions to manage third-party ICT concentration risk. Which graph capability most directly addresses this requirement?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-an-audit-trail-records-the-who-what-when-where-and-why-of-system-activities-why-does-representing-audit-events-as-graph-nodes-connected-to-resource-nodes-provide-advantages-over-storing-audit-logs-in-a-separate-relational-log-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. An audit trail records the "who, what, when, where, and why" of system activities. Why does representing audit events as graph nodes connected to resource nodes provide advantages over storing audit logs in a separate relational log table?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-a-healthcare-organization-generates-a-compliance-report-for-auditors-showing-all-systems-processing-ephi-and-their-associated-security-controls-what-data-quality-property-must-the-it-management-graph-maintain-for-this-evidence-to-remain-credible-over-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. A healthcare organization generates a compliance report for auditors showing all systems processing ePHI and their associated security controls. What data quality property must the IT management graph maintain for this evidence to remain credible over time?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-risk-assessment-methodologies-use-likelihood-and-impact-scores-to-prioritize-risks-how-does-graph-based-risk-modeling-enhance-quantitative-risk-assessment-beyond-what-a-standalone-risk-register-spreadsheet-can-provide" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Risk assessment methodologies use likelihood and impact scores to prioritize risks. How does graph-based risk modeling enhance quantitative risk assessment beyond what a standalone risk register spreadsheet can provide?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-an-organization-applying-rbac-requires-that-employees-who-approve-financial-transactions-cannot-also-audit-those-same-transactions-which-rbac-concept-directly-addresses-this-requirement" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. An organization applying RBAC requires that employees who approve financial transactions cannot also audit those same transactions. Which RBAC concept directly addresses this requirement?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-graph-traversal-can-answer-the-access-control-question-can-user-a-access-resource-b-in-microseconds-what-graph-path-does-a-correctly-modeled-rbac-system-follow-to-answer-this-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Graph traversal can answer the access control question "Can User A access Resource B?" in microseconds. What graph path does a correctly modeled RBAC system follow to answer this question?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-a-security-team-uses-graph-traversal-to-identify-all-users-who-have-access-to-systems-containing-both-personal-data-and-financial-data-simultaneously-why-is-this-query-valuable-from-a-compliance-and-risk-perspective" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. A security team uses graph traversal to identify all users who have access to systems containing both personal data and financial data simultaneously. Why is this query valuable from a compliance and risk perspective?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-an-organization-preparing-for-a-dora-audit-answers-the-question-which-critical-ict-systems-depend-on-third-party-cloud-providers-in-under-one-minute-using-graph-traversal-compared-to-four-weeks-using-manual-spreadsheet-analysis-which-structural-property-of-the-it-management-graph-makes-this-transformation-possible" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. An organization preparing for a DORA audit answers the question "Which critical ICT systems depend on third-party cloud providers?" in under one minute using graph traversal, compared to four weeks using manual spreadsheet analysis. Which structural property of the IT management graph makes this transformation possible?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/11-compliance-risk-and-security/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-compliance-risk-management-and-security">Quiz: Compliance, Risk Management, and Security</h1>
+<p>Test your understanding of regulatory frameworks, audit trails, risk assessment, RBAC, and graph-based compliance verification with these review questions.</p>
+<hr />
+<h4 id="1-why-does-graph-traversal-provide-a-fundamental-advantage-over-multi-table-sql-joins-when-answering-hipaa-compliance-questions-such-as-which-systems-process-electronic-protected-health-information-ephi">1. Why does graph traversal provide a fundamental advantage over multi-table SQL joins when answering HIPAA compliance questions such as "Which systems process electronic protected health information (ePHI)?"</h4>
+<div class="upper-alpha">
+<ol>
+<li>Graph databases store ePHI classification directly in node labels, while relational databases require a separate classification table that must be joined for every query</li>
+<li>Graph traversal performs constant-time O(1) operations per hop regardless of total graph size, while SQL joins degrade exponentially as hop count increases—enabling millisecond responses to complex multi-hop compliance queries</li>
+<li>Graph databases automatically enforce HIPAA access control rules during traversal, while SQL databases require custom stored procedures to apply these rules during query execution</li>
+<li>Graph traversal is simpler to audit than SQL execution plans, which satisfies the HIPAA requirement that compliance queries must be understandable by non-technical auditors</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. HIPAA compliance questions require tracing ePHI through multiple layers of infrastructure—from databases through APIs through applications through servers through network devices. In a relational database, each layer requires an additional JOIN operation, and performance degrades exponentially as hop count grows. A 6-hop query that traces ePHI from a database through its full infrastructure stack may time out entirely in SQL. Graph traversal using index-free adjacency completes the same traversal in milliseconds, enabling real-time compliance checking rather than periodic batch analysis.</p>
+<p><strong>Concept Tested:</strong> Regulatory Compliance / HIPAA</p>
+</details>
+<hr />
+<h4 id="2-gdprs-right-to-erasure-right-to-be-forgotten-creates-a-significant-technical-challenge-for-organizations-how-does-an-it-management-graph-enable-organizations-to-respond-to-deletion-requests-effectively">2. GDPR's "right to erasure" (right to be forgotten) creates a significant technical challenge for organizations. How does an IT management graph enable organizations to respond to deletion requests effectively?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The graph stores a copy of all personal data alongside system metadata, enabling direct deletion of personal data from a single location without searching multiple databases</li>
+<li>Graph traversal from a personal data category node identifies every database, application, and system that stores or processes that individual's data, creating a comprehensive deletion checklist across the entire IT estate</li>
+<li>The graph enforces GDPR deletion policies by automatically purging nodes tagged as personal data after the maximum retention period, without requiring manual deletion requests</li>
+<li>The graph monitors incoming deletion requests and routes them to the appropriate data steward based on the data classification of the requested records</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Responding to an erasure request requires knowing every location where an individual's personal data exists across a complex, distributed application landscape. Without complete data lineage, organizations risk missing copies in backup systems, analytics databases, or third-party integrations—leaving them technically non-compliant even after attempting to honor the request. Graph traversal starting from a personal data category node and following all data flow relationships systematically identifies every system that must be updated, providing the comprehensive coverage that manual searches and spreadsheet inventories cannot reliably achieve.</p>
+<p><strong>Concept Tested:</strong> GDPR / Regulatory Compliance</p>
+</details>
+<hr />
+<h4 id="3-the-digital-operational-resilience-act-dora-requires-eu-financial-institutions-to-manage-third-party-ict-concentration-risk-which-graph-capability-most-directly-addresses-this-requirement">3. The Digital Operational Resilience Act (DORA) requires EU financial institutions to manage third-party ICT concentration risk. Which graph capability most directly addresses this requirement?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Graph databases support multi-tenancy, allowing financial institutions to store ICT registers for multiple subsidiaries in separate graph instances without data commingling</li>
+<li>Graph traversal from third-party vendor nodes identifies every financial application, business process, and critical service that depends on each vendor—enabling concentration risk assessment and outage impact modeling</li>
+<li>Graph databases enforce data residency requirements by automatically routing third-party dependency data to storage nodes located within the EU jurisdiction</li>
+<li>Graph databases generate DORA-compliant reports automatically using built-in regulatory reporting templates that are updated when the regulation changes</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. DORA's concentration risk requirement asks: "If this third-party cloud provider or technology vendor fails, what is the impact?" This is fundamentally a blast radius calculation. Graph traversal from a vendor node (e.g., a major cloud provider) upward through all hosted applications and services to dependent business processes produces a complete impact map in milliseconds. If that traversal reveals that 60% of critical financial services depend on a single provider, regulators and executives can see the concentration risk directly. This visibility enables informed decisions about diversification and contingency planning that spreadsheet-based vendor registers cannot support.</p>
+<p><strong>Concept Tested:</strong> DORA / Digital Operational Resilience Act</p>
+</details>
+<hr />
+<h4 id="4-an-audit-trail-records-the-who-what-when-where-and-why-of-system-activities-why-does-representing-audit-events-as-graph-nodes-connected-to-resource-nodes-provide-advantages-over-storing-audit-logs-in-a-separate-relational-log-table">4. An audit trail records the "who, what, when, where, and why" of system activities. Why does representing audit events as graph nodes connected to resource nodes provide advantages over storing audit logs in a separate relational log table?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Graph-based audit storage uses less disk space than relational audit tables because graph nodes are compressed more efficiently than relational rows</li>
+<li>Representing audit events as nodes connected to resources enables traversal queries such as "Show all access events for this database and all databases it replicates to"—queries that require complex joins across multiple tables in a relational system</li>
+<li>Graph databases support automatic expiration policies that delete audit records after regulatory retention periods, while relational audit tables require manual purge scripts</li>
+<li>Graph databases can store audit events with millisecond precision timestamps, while relational databases are limited to second-level timestamp granularity</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. The advantage of graph-based audit trails lies in relationship-aware queries. When an auditor asks "Show all access to this database, including through any applications or APIs that connect to it," a graph traversal follows the edges: database node → connected applications → their access logs → users who triggered those accesses. In a relational system, this requires joining the audit log table against application tables, then against API tables, then against user tables—multiple joins that grow complex and slow as query scope expands. The graph model makes relationship-traversing audit queries both natural to express and fast to execute.</p>
+<p><strong>Concept Tested:</strong> Audit Trail</p>
+</details>
+<hr />
+<h4 id="5-a-healthcare-organization-generates-a-compliance-report-for-auditors-showing-all-systems-processing-ephi-and-their-associated-security-controls-what-data-quality-property-must-the-it-management-graph-maintain-for-this-evidence-to-remain-credible-over-time">5. A healthcare organization generates a compliance report for auditors showing all systems processing ePHI and their associated security controls. What data quality property must the IT management graph maintain for this evidence to remain credible over time?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The graph must implement JSON Schema validation on all incoming records to ensure ePHI-tagged nodes conform to the defined schema structure</li>
+<li>The graph must maintain current accuracy through continuous automated discovery that detects new systems connecting to ePHI data stores and reflects decommissioned systems—so reports represent actual infrastructure rather than outdated documentation</li>
+<li>The graph must store audit trail records for all compliance report queries so auditors can verify the provenance of each data point in the generated report</li>
+<li>The graph must enforce mandatory access controls that prevent compliance reports from being generated by users without the Compliance Analyst role</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Compliance evidence is only credible if it reflects reality. An IT management graph that was accurate six months ago but has not been updated since new systems were deployed will generate reports that omit those systems—potentially concealing compliance gaps from auditors. The credibility of graph-based compliance reporting depends on maintaining current accuracy through automated discovery, regular reconciliation with authoritative sources, and continuous drift detection. Organizations that demonstrate continuous graph maintenance as part of their compliance program build auditor trust; those whose graphs are known to be stale face skepticism even when the reports show favorable results.</p>
+<p><strong>Concept Tested:</strong> Compliance Reporting / Audit Trail</p>
+</details>
+<hr />
+<h4 id="6-risk-assessment-methodologies-use-likelihood-and-impact-scores-to-prioritize-risks-how-does-graph-based-risk-modeling-enhance-quantitative-risk-assessment-beyond-what-a-standalone-risk-register-spreadsheet-can-provide">6. Risk assessment methodologies use likelihood and impact scores to prioritize risks. How does graph-based risk modeling enhance quantitative risk assessment beyond what a standalone risk register spreadsheet can provide?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Graph databases perform automatic statistical calculations of likelihood percentages by analyzing historical incident data stored in the graph</li>
+<li>Graph traversal enables scenario analysis: starting from a threat node, traversal identifies all connected assets, evaluates existing control effectiveness, and aggregates impact across all affected business services—automatically recalculating residual risk when controls change</li>
+<li>Graph databases enforce consistent scoring scales by preventing risk entries that use non-standard likelihood or impact values outside the defined range</li>
+<li>Graphs visualize risk registers as network diagrams, making it easier for non-technical executives to understand risk relationships compared to spreadsheet rows</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. A risk register spreadsheet captures likelihood and impact scores for individual risks but cannot model the relationships between risks, assets, controls, and business impacts. When a new security control is implemented that reduces the likelihood of a threat, a spreadsheet requires manual updates to all affected risks. A graph where risks, assets, controls, and business services are connected nodes allows traversal to automatically identify which risks are mitigated by a given control and recalculate residual risk scores. Scenario analysis ("what if this control fails?") involves removing a control node and re-running risk calculations—a graph query, not a manual spreadsheet update.</p>
+<p><strong>Concept Tested:</strong> Risk Assessment / Risk Management</p>
+</details>
+<hr />
+<h4 id="7-an-organization-applying-rbac-requires-that-employees-who-approve-financial-transactions-cannot-also-audit-those-same-transactions-which-rbac-concept-directly-addresses-this-requirement">7. An organization applying RBAC requires that employees who approve financial transactions cannot also audit those same transactions. Which RBAC concept directly addresses this requirement?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Least privilege — limiting each role to only the minimum permissions needed prevents any single user from accumulating both approval and audit capabilities</li>
+<li>Role hierarchy — creating a senior role that inherits both approval and audit permissions ensures only designated individuals can perform both functions</li>
+<li>Separation of duty — a constraint preventing users from being assigned to conflicting roles that together would enable fraud or control circumvention</li>
+<li>Attribute-Based Access Control — adding a "transaction_type" attribute to resource nodes blocks access when the requesting user's role matches the approver role for that transaction</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Separation of duty (segregation of duties) is a security principle that prevents any single individual from controlling all phases of a sensitive process. In RBAC, this is implemented as a constraint that prevents a user from holding two mutually exclusive roles simultaneously—"Financial Approver" and "Financial Auditor" in this case. Graph databases can represent these constraints as REQUIRES_MUTUAL_EXCLUSION relationships between role nodes, automatically enforced when user-to-role assignments are made. This is a direct compliance control for fraud prevention required by frameworks like SOX (Sarbanes-Oxley Act).</p>
+<p><strong>Concept Tested:</strong> Role-Based Access Control / RBAC / Security Model</p>
+</details>
+<hr />
+<h4 id="8-graph-traversal-can-answer-the-access-control-question-can-user-a-access-resource-b-in-microseconds-what-graph-path-does-a-correctly-modeled-rbac-system-follow-to-answer-this-question">8. Graph traversal can answer the access control question "Can User A access Resource B?" in microseconds. What graph path does a correctly modeled RBAC system follow to answer this question?</h4>
+<div class="upper-alpha">
+<ol>
+<li>User A → IS_MEMBER_OF → Access Control List → CONTAINS → Resource B</li>
+<li>User A → HAS_ROLE → Role → CAN_ACCESS → Resource B, checking that the permission property on the CAN_ACCESS relationship includes the requested operation type</li>
+<li>User A → EMPLOYED_BY → Department → OWNS → Resource B, checking that the department's ownership includes authorization for the requested operation</li>
+<li>Resource B → PROTECTED_BY → Security Policy → PERMITS → User A, checking that the policy grants access to users with User A's attributes</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. In a standard RBAC graph model, the access check traversal follows: User node → HAS_ROLE relationship → Role node → CAN_ACCESS relationship → Resource node. The CAN_ACCESS relationship carries a permission property (READ, WRITE, DELETE, ADMIN), and the traversal filters for the specific operation being requested. This two-hop traversal executes in microseconds because it follows direct pointers rather than scanning tables. Complex scenarios like role hierarchies add one more hop (Role → MEMBER_OF → Parent Role → CAN_ACCESS → Resource) but remain fast due to index-free adjacency.</p>
+<p><strong>Concept Tested:</strong> RBAC / Access Control</p>
+</details>
+<hr />
+<h4 id="9-a-security-team-uses-graph-traversal-to-identify-all-users-who-have-access-to-systems-containing-both-personal-data-and-financial-data-simultaneously-why-is-this-query-valuable-from-a-compliance-and-risk-perspective">9. A security team uses graph traversal to identify all users who have access to systems containing both personal data and financial data simultaneously. Why is this query valuable from a compliance and risk perspective?</h4>
+<div class="upper-alpha">
+<ol>
+<li>It identifies users who should be promoted to senior data steward roles because their broad access demonstrates they are the most knowledgeable about the organization's data assets</li>
+<li>It identifies excessive privilege combinations that create elevated compliance and fraud risk—access to both personal and financial data together enables more damaging breaches and may violate separation of duty requirements</li>
+<li>It identifies users whose accounts should be consolidated to reduce the total number of active user accounts that must be managed by the IT security team</li>
+<li>It identifies which access control policies are working correctly by verifying that only appropriately authorized users have access to sensitive data categories</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Cross-domain access—users with privileges spanning both sensitive personal data and financial data—represents higher risk than access to either domain alone. A compromised account or malicious insider with both access types can cause damage across multiple regulatory domains simultaneously (GDPR violation and financial fraud). Regulations like GDPR and PCI DSS require that access to sensitive data is limited to those with a business need, and combined access to multiple sensitive domains requires particularly strong justification. Graph queries that intersect access permissions across data classification domains reveal these risk concentrations that role-by-role reviews would miss.</p>
+<p><strong>Concept Tested:</strong> Security Model / RBAC / Risk Assessment</p>
+</details>
+<hr />
+<h4 id="10-an-organization-preparing-for-a-dora-audit-answers-the-question-which-critical-ict-systems-depend-on-third-party-cloud-providers-in-under-one-minute-using-graph-traversal-compared-to-four-weeks-using-manual-spreadsheet-analysis-which-structural-property-of-the-it-management-graph-makes-this-transformation-possible">10. An organization preparing for a DORA audit answers the question "Which critical ICT systems depend on third-party cloud providers?" in under one minute using graph traversal, compared to four weeks using manual spreadsheet analysis. Which structural property of the IT management graph makes this transformation possible?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The graph database stores all data in memory rather than on disk, providing the speed improvement that enables sub-minute queries across millions of records</li>
+<li>The graph explicitly models third-party vendor relationships as typed edges (HOSTED_BY, CONTRACTED_FROM) connecting ICT system nodes to vendor nodes, so traversal from any vendor node immediately reveals all dependent systems without joining multiple separate data tables</li>
+<li>The graph uses compression algorithms that reduce the storage footprint of vendor relationship data, enabling faster retrieval than equivalent data stored in normalized relational tables</li>
+<li>The graph database parallelizes the query across multiple cluster nodes, distributing the scanning workload in a way that relational databases cannot replicate for multi-hop queries</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. The speed improvement comes from graph structure, not hardware. When vendor relationships are modeled as explicit edges (HOSTED_BY, CONTRACTED_FROM) between system nodes and vendor nodes, answering "Which systems depend on this vendor?" is a single traversal: start at the vendor node, follow all incoming HOSTED_BY or CONTRACTED_FROM edges, collect the connected system nodes. No JOIN operations are required, no spreadsheets must be searched, and no emails need to be sent to application owners. The graph's explicit relationship model makes the connections directly queryable, transforming what was a weeks-long evidence-gathering exercise into a millisecond database operation.</p>
+<p><strong>Concept Tested:</strong> Compliance Reporting / DORA / Regulatory Compliance</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../12-digital-transformation-and-advanced-topics/" class="md-footer__link md-footer__link--next" aria-label="Next: Content">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>

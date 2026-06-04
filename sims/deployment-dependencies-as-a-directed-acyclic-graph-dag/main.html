@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Deployment Dependencies DAG</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 1050px; margin: 0 auto; padding: 12px; }
+        h1 { font-size: 18px; color: #1a3a6c; margin-bottom: 4px; }
+        .subtitle { font-size: 12px; color: #666; margin-bottom: 10px; }
+        .layout { display: flex; gap: 10px; }
+        #network { flex: 1; height: 500px; background: white; border: 1px solid #dee2e6; border-radius: 8px; }
+        .sidebar { width: 260px; display: flex; flex-direction: column; gap: 8px; }
+        .panel { background: white; border: 1px solid #dee2e6; border-radius: 8px; padding: 12px; }
+        .panel h3 { font-size: 13px; color: #1a3a6c; margin-bottom: 8px; }
+        button { width: 100%; padding: 7px; border: none; border-radius: 4px; font-size: 12px; cursor: pointer; margin-bottom: 4px; font-weight: 600; }
+        .btn-topo   { background: #1a3a6c; color: white; }
+        .btn-critical { background: #e53935; color: white; }
+        .btn-parallel { background: #43a047; color: white; }
+        .btn-reset  { background: #6c757d; color: white; }
+        .strategy-row { display: flex; justify-content: space-between; font-size: 11px; padding: 4px 0; border-bottom: 1px solid #f0f0f0; }
+        .strategy-row b { color: #1a3a6c; }
+        .legend { display: flex; flex-wrap: wrap; gap: 6px; }
+        .leg-item { display: flex; align-items: center; gap: 4px; font-size: 11px; }
+        .leg-dot { width: 12px; height: 12px; border-radius: 3px; }
+        #deploy-msg { font-size: 12px; color: #1a3a6c; font-weight: 600; text-align: center; min-height: 20px; }
+    </style>
+</head>
+<body>
+<div id="container">
+    <h1>Deployment Dependencies as a Directed Acyclic Graph (DAG)</h1>
+    <p class="subtitle">Topological ordering determines safe deployment sequences — hover nodes for details</p>
+    <div class="layout">
+        <div id="network"></div>
+        <div class="sidebar">
+            <div class="panel">
+                <h3>Controls</h3>
+                <button class="btn-topo" onclick="animateDeploy()">Animate Deployment Order</button>
+                <button class="btn-critical" onclick="showCriticalPath()">Show Critical Path</button>
+                <button class="btn-parallel" onclick="showParallel()">Show Parallelism</button>
+                <button class="btn-reset" onclick="resetGraph()">Reset</button>
+                <div id="deploy-msg"></div>
+            </div>
+            <div class="panel">
+                <h3>Deployment Strategy</h3>
+                <div class="strategy-row"><span>Sequential (1 at a time)</span><b>~185 min</b></div>
+                <div class="strategy-row"><span>Layer-based parallel</span><b>~62 min</b></div>
+                <div class="strategy-row"><span>Critical path (max parallel)</span><b>~45 min</b></div>
+            </div>
+            <div class="panel">
+                <h3>Legend</h3>
+                <div class="legend">
+                    <div class="leg-item"><div class="leg-dot" style="background:#546e7a"></div>Infrastructure</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#f57c00"></div>Database</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#42a5f5"></div>Service</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#1976d2"></div>Application</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#43a047"></div>Deployed</div>
+                    <div class="leg-item"><div class="leg-dot" style="background:#e53935"></div>Critical Path</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="deployment-dependencies-as-a-directed-acyclic-graph-dag.js"></script>
+</body>
+</html>

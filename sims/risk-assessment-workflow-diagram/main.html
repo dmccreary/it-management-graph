@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Risk Assessment Workflow Diagram</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 960px; margin: 0 auto; padding: 10px; background: white; }
+        h1 { font-size: 15px; color: #1a3a6c; text-align: center; margin-bottom: 4px; }
+        .subtitle { font-size: 11px; color: #666; text-align: center; margin-bottom: 8px; }
+        #diagram-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 16px;
+            background: white;
+            min-height: 480px;
+        }
+        .mermaid { display: flex; justify-content: center; }
+        .legend-row {
+            display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+            margin-top: 10px; font-size: 11px;
+        }
+        .legend-item { display: flex; align-items: center; gap: 5px; }
+        .legend-dot { width: 12px; height: 12px; border-radius: 2px; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>IT Change Risk Assessment Workflow</h1>
+        <div class="subtitle">Graph-Based Risk Management: From Identification to Closure</div>
+        <div id="diagram-wrapper">
+            <div class="mermaid">
+flowchart TD
+    A([🔍 New Risk Identified]) --> B[Create Risk Node\nin Graph DB]
+    B --> C[Query Related Assets\nvia Graph Traversal]
+    C --> D[Identify Existing\nControls]
+    D --> E{Controls\nAdequate?}
+    E -- Yes --> F([✅ Document\nAccepted Risk])
+    E -- No --> G[Calculate\nResidual Risk Score\nRisk × 1-Effectiveness]
+    G --> H{Residual\nRisk Level?}
+    H -- Low < 25 --> F
+    H -- Medium 25-75 --> I[Assign to\nControl Owner]
+    H -- High > 75 --> J[🔴 Escalate to\nExecutive Leadership]
+    I --> K[Create Remediation\nTasks as Graph Nodes]
+    J --> K
+    K --> L[Update Control\nEffectiveness in Graph]
+    L --> M{Risk Below\nThreshold?}
+    M -- Yes --> N([🟢 Close Risk\nAudit Trail Preserved])
+    M -- No --> G
+
+    style A fill:#e3f2fd,stroke:#1565c0,color:#0d47a1
+    style B fill:#e8eaf6,stroke:#3949ab,color:#1a237e
+    style C fill:#e1f5fe,stroke:#0277bd,color:#01579b
+    style D fill:#e1f5fe,stroke:#0277bd,color:#01579b
+    style E fill:#fff9c4,stroke:#f9a825,color:#333
+    style F fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20
+    style G fill:#fff3e0,stroke:#e65100,color:#bf360c
+    style H fill:#fff9c4,stroke:#f9a825,color:#333
+    style I fill:#fce4ec,stroke:#c62828,color:#b71c1c
+    style J fill:#ffcdd2,stroke:#b71c1c,color:#7f0000
+    style K fill:#fce4ec,stroke:#c62828,color:#b71c1c
+    style L fill:#e1f5fe,stroke:#0277bd,color:#01579b
+    style M fill:#fff9c4,stroke:#f9a825,color:#333
+    style N fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20
+            </div>
+        </div>
+        <div class="legend-row">
+            <div class="legend-item"><div class="legend-dot" style="background:#e1f5fe;border:1px solid #0277bd"></div> Graph DB Query/Calc</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#fff9c4;border:1px solid #f9a825"></div> Decision Point</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#e8f5e9;border:1px solid #2e7d32"></div> Risk Accepted/Closed</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#fce4ec;border:1px solid #c62828"></div> Remediation Required</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#ffcdd2;border:1px solid #b71c1c"></div> Executive Escalation</div>
+        </div>
+    </div>
+    <script src="risk-assessment-workflow-diagram.js"></script>
+</body>
+</html>

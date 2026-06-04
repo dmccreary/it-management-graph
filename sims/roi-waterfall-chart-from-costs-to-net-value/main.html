@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>ROI Waterfall Chart: From Costs to Net Value</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 900px; margin: 0 auto; padding: 12px; background: white; }
+        h1 { font-size: 14px; text-align: center; color: #1a3a6c; margin-bottom: 2px; line-height: 1.3; }
+        .subtitle { font-size: 11px; text-align: center; color: #666; margin-bottom: 8px; }
+        #chart-wrapper { position: relative; height: 340px; }
+        .roi-box {
+            margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap;
+        }
+        .roi-card {
+            flex: 1; min-width: 160px; padding: 8px 12px; border-radius: 6px;
+            font-size: 11px; line-height: 1.5;
+        }
+        .roi-card h4 { font-size: 13px; margin-bottom: 3px; }
+        .card-blue  { background: #e3f2fd; border-left: 4px solid #1e88e5; }
+        .card-green { background: #e8f5e9; border-left: 4px solid #43a047; }
+        .card-gold  { background: #fff8e1; border-left: 4px solid #fdd835; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>ROI Waterfall Analysis: How $647K Investment Creates $2.3M in Value</h1>
+        <div class="subtitle">3-Year IT Management Graph Implementation (ServiceNow) — Hover bars for details</div>
+        <div id="chart-wrapper">
+            <canvas id="chart"></canvas>
+        </div>
+        <div class="roi-box">
+            <div class="roi-card card-blue">
+                <h4>ROI: 361%</h4>
+                Net Value $2,336K ÷ Investment $647K<br>
+                <strong>Every $1 invested → $3.61 in value</strong>
+            </div>
+            <div class="roi-card card-green">
+                <h4>Largest Benefit: Prevented Outages</h4>
+                $2.0M (67% of total benefits)<br>
+                Avoided change-related incidents
+            </div>
+            <div class="roi-card card-gold">
+                <h4>Payback: ~Month 14</h4>
+                Investment recovered after<br>
+                Operational Efficiency + Prevented Outages
+            </div>
+        </div>
+    </div>
+    <script src="roi-waterfall-chart-from-costs-to-net-value.js"></script>
+</body>
+</html>

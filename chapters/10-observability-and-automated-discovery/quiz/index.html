@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/10-observability-and-automated-discovery/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../11-compliance-risk-and-security/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/10-observability-and-automated-discovery/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/10-observability-and-automated-discovery/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/10-observability-and-automated-discovery/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-observability-monitoring-and-automated-discovery" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-graph-theory-and-database-foundations/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-graph-database-technologies/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-data-quality-and-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_11" id="__nav_4_11_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_11">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 10 - Observability, Monitoring, and Automated Discovery
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-how-does-observability-differ-fundamentally-from-traditional-monitoring-in-its-approach-to-understanding-system-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. How does observability differ fundamentally from traditional monitoring in its approach to understanding system behavior?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-three-pillars-of-observabilitylogs-metrics-and-traceseach-answer-a-different-class-of-question-which-pillar-most-directly-reveals-service-to-service-dependencies-in-a-distributed-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. The three pillars of observability—logs, metrics, and traces—each answer a different class of question. Which pillar most directly reveals service-to-service dependencies in a distributed application?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-opentelemetry-has-become-the-industry-standard-for-observability-instrumentation-what-problem-does-it-solve-that-motivated-its-creation" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. OpenTelemetry has become the industry standard for observability instrumentation. What problem does it solve that motivated its creation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ebpf-extended-berkeley-packet-filter-enables-automated-dependency-discovery-without-requiring-changes-to-application-code-which-mechanism-makes-this-possible" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. eBPF (Extended Berkeley Packet Filter) enables automated dependency discovery without requiring changes to application code. Which mechanism makes this possible?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-automated-discovery-combines-multiple-complementary-techniques-rather-than-relying-on-a-single-method-why-is-this-multi-source-approach-essential-for-comprehensive-graph-accuracy" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Automated discovery combines multiple complementary techniques rather than relying on a single method. Why is this multi-source approach essential for comprehensive graph accuracy?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-network-topology-and-service-topology-provide-complementary-but-distinct-views-of-it-infrastructure-which-scenario-illustrates-a-case-where-service-topology-is-critical-but-network-topology-alone-is-insufficient" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Network topology and service topology provide complementary but distinct views of IT infrastructure. Which scenario illustrates a case where service topology is critical but network topology alone is insufficient?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-dynamic-topology-is-contrasted-with-static-dependency-maps-in-the-context-of-cloud-native-infrastructure-what-specific-capability-makes-dynamic-topology-essential-for-kubernetes-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Dynamic topology is contrasted with static dependency maps in the context of cloud-native infrastructure. What specific capability makes dynamic topology essential for Kubernetes environments?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-configuration-drift-is-described-as-particularly-dangerous-in-it-environments-which-characteristic-of-configuration-drift-makes-it-more-hazardous-than-other-types-of-it-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Configuration drift is described as particularly dangerous in IT environments. Which characteristic of configuration drift makes it more hazardous than other types of IT problems?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-a-drift-detection-system-compares-actual-server-configurations-against-baseline-definitions-stored-in-infrastructure-as-code-terraform-templates-a-deviation-is-found-a-production-server-has-an-additional-open-port-8443-not-present-in-the-terraform-template-how-does-it-management-graph-context-enhance-the-response-to-this-alert" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. A drift detection system compares actual server configurations against baseline definitions stored in infrastructure-as-code (Terraform templates). A deviation is found: a production server has an additional open port (8443) not present in the Terraform template. How does IT management graph context enhance the response to this alert?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-an-organization-achieves-98-graph-accuracy-for-its-it-management-graph-using-automated-discovery-compared-to-40-50-accuracy-with-its-previous-manually-maintained-cmdb-which-combination-of-automated-discovery-techniques-most-directly-explains-this-accuracy-improvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. An organization achieves 98% graph accuracy for its IT management graph using automated discovery, compared to 40-50% accuracy with its previous manually maintained CMDB. Which combination of automated discovery techniques most directly explains this accuracy improvement?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../11-compliance-risk-and-security/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../12-digital-transformation-and-advanced-topics/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-how-does-observability-differ-fundamentally-from-traditional-monitoring-in-its-approach-to-understanding-system-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. How does observability differ fundamentally from traditional monitoring in its approach to understanding system behavior?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-three-pillars-of-observabilitylogs-metrics-and-traceseach-answer-a-different-class-of-question-which-pillar-most-directly-reveals-service-to-service-dependencies-in-a-distributed-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. The three pillars of observability—logs, metrics, and traces—each answer a different class of question. Which pillar most directly reveals service-to-service dependencies in a distributed application?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-opentelemetry-has-become-the-industry-standard-for-observability-instrumentation-what-problem-does-it-solve-that-motivated-its-creation" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. OpenTelemetry has become the industry standard for observability instrumentation. What problem does it solve that motivated its creation?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ebpf-extended-berkeley-packet-filter-enables-automated-dependency-discovery-without-requiring-changes-to-application-code-which-mechanism-makes-this-possible" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. eBPF (Extended Berkeley Packet Filter) enables automated dependency discovery without requiring changes to application code. Which mechanism makes this possible?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-automated-discovery-combines-multiple-complementary-techniques-rather-than-relying-on-a-single-method-why-is-this-multi-source-approach-essential-for-comprehensive-graph-accuracy" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Automated discovery combines multiple complementary techniques rather than relying on a single method. Why is this multi-source approach essential for comprehensive graph accuracy?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-network-topology-and-service-topology-provide-complementary-but-distinct-views-of-it-infrastructure-which-scenario-illustrates-a-case-where-service-topology-is-critical-but-network-topology-alone-is-insufficient" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Network topology and service topology provide complementary but distinct views of IT infrastructure. Which scenario illustrates a case where service topology is critical but network topology alone is insufficient?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-dynamic-topology-is-contrasted-with-static-dependency-maps-in-the-context-of-cloud-native-infrastructure-what-specific-capability-makes-dynamic-topology-essential-for-kubernetes-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Dynamic topology is contrasted with static dependency maps in the context of cloud-native infrastructure. What specific capability makes dynamic topology essential for Kubernetes environments?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-configuration-drift-is-described-as-particularly-dangerous-in-it-environments-which-characteristic-of-configuration-drift-makes-it-more-hazardous-than-other-types-of-it-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Configuration drift is described as particularly dangerous in IT environments. Which characteristic of configuration drift makes it more hazardous than other types of IT problems?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-a-drift-detection-system-compares-actual-server-configurations-against-baseline-definitions-stored-in-infrastructure-as-code-terraform-templates-a-deviation-is-found-a-production-server-has-an-additional-open-port-8443-not-present-in-the-terraform-template-how-does-it-management-graph-context-enhance-the-response-to-this-alert" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. A drift detection system compares actual server configurations against baseline definitions stored in infrastructure-as-code (Terraform templates). A deviation is found: a production server has an additional open port (8443) not present in the Terraform template. How does IT management graph context enhance the response to this alert?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-an-organization-achieves-98-graph-accuracy-for-its-it-management-graph-using-automated-discovery-compared-to-40-50-accuracy-with-its-previous-manually-maintained-cmdb-which-combination-of-automated-discovery-techniques-most-directly-explains-this-accuracy-improvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. An organization achieves 98% graph accuracy for its IT management graph using automated discovery, compared to 40-50% accuracy with its previous manually maintained CMDB. Which combination of automated discovery techniques most directly explains this accuracy improvement?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/10-observability-and-automated-discovery/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-observability-monitoring-and-automated-discovery">Quiz: Observability, Monitoring, and Automated Discovery</h1>
+<p>Test your understanding of observability pillars, telemetry, OpenTelemetry, eBPF, automated discovery, dynamic topology, and configuration drift detection with these review questions.</p>
+<hr />
+<h4 id="1-how-does-observability-differ-fundamentally-from-traditional-monitoring-in-its-approach-to-understanding-system-behavior">1. How does observability differ fundamentally from traditional monitoring in its approach to understanding system behavior?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Observability replaces monitoring entirely by using machine learning to predict failures before they occur, eliminating the need for threshold-based alerting</li>
+<li>Observability collects only structured metric data, while traditional monitoring collects unstructured logs that require manual parsing</li>
+<li>Observability enables investigation of unknown failure modes by providing data to answer arbitrary questions about system state, while monitoring tracks predefined metrics and alerts on known failure conditions</li>
+<li>Observability requires agents installed on every component, while traditional monitoring uses agentless network scanning that does not affect system performance</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. The fundamental distinction is between answering "Is there a problem?" (monitoring) and "Why is there a problem?" (observability). Monitoring tracks predefined thresholds—CPU above 80%, disk below 10%—and alerts when known failure conditions occur. Observability provides logs, metrics, and traces rich enough to investigate unexpected failures whose causes were not anticipated when the system was built. In complex distributed systems where failure modes are combinatorially large, observability's ability to answer arbitrary questions is essential.</p>
+<p><strong>Concept Tested:</strong> Observability / Monitoring</p>
+</details>
+<hr />
+<h4 id="2-the-three-pillars-of-observabilitylogs-metrics-and-traceseach-answer-a-different-class-of-question-which-pillar-most-directly-reveals-service-to-service-dependencies-in-a-distributed-application">2. The three pillars of observability—logs, metrics, and traces—each answer a different class of question. Which pillar most directly reveals service-to-service dependencies in a distributed application?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Logs, because application log lines include the hostname of every service called during request processing</li>
+<li>Metrics, because time-series graphs show correlated latency spikes that reveal which services affect each other</li>
+<li>Traces, because distributed traces record the complete path a request travels across services, including each service-to-service call and its timing</li>
+<li>Metrics, because error rate correlations between services mathematically prove dependency relationships</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Distributed traces record the full journey of a request through a system—a trace spans from the initial API call through every downstream service invocation, database query, and external call required to complete the request. Each service-to-service call appears as a "span" in the trace with timing and metadata. This trace data directly reveals dependency relationships that can be automatically extracted and used to populate IT management graph edges, making traces the most direct source for service topology discovery.</p>
+<p><strong>Concept Tested:</strong> Telemetry / Observability</p>
+</details>
+<hr />
+<h4 id="3-opentelemetry-has-become-the-industry-standard-for-observability-instrumentation-what-problem-does-it-solve-that-motivated-its-creation">3. OpenTelemetry has become the industry standard for observability instrumentation. What problem does it solve that motivated its creation?</h4>
+<div class="upper-alpha">
+<ol>
+<li>OpenTelemetry provides a visual dashboard interface that replaces proprietary monitoring UIs from vendors like Datadog and New Relic</li>
+<li>OpenTelemetry solves vendor lock-in by providing vendor-neutral APIs, SDKs, and data formats, so instrumented applications can export telemetry to any observability backend without code changes</li>
+<li>OpenTelemetry provides automatic anomaly detection that identifies unusual patterns in telemetry data without manual threshold configuration</li>
+<li>OpenTelemetry encrypts all telemetry data in transit and at rest, solving the security problem of sensitive operational data being transmitted in plaintext</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Before OpenTelemetry, organizations faced vendor lock-in: instrumenting an application for Datadog meant Datadog-specific SDKs; switching to a different backend required re-instrumenting the entire application. OpenTelemetry defines a standard set of APIs and SDKs for generating traces, metrics, and logs, plus a standard protocol (OTLP) for transmitting them. The OpenTelemetry Collector routes this data to any backend. Organizations can change observability vendors without touching application code, and a single instrumented application can send data to multiple backends simultaneously.</p>
+<p><strong>Concept Tested:</strong> OpenTelemetry</p>
+</details>
+<hr />
+<h4 id="4-ebpf-extended-berkeley-packet-filter-enables-automated-dependency-discovery-without-requiring-changes-to-application-code-which-mechanism-makes-this-possible">4. eBPF (Extended Berkeley Packet Filter) enables automated dependency discovery without requiring changes to application code. Which mechanism makes this possible?</h4>
+<div class="upper-alpha">
+<ol>
+<li>eBPF installs a lightweight proxy sidecar container alongside each application that intercepts all network traffic before forwarding it to the destination</li>
+<li>eBPF uses machine learning to infer application dependencies from historical network traffic patterns stored in monitoring databases</li>
+<li>eBPF runs sandboxed programs in Linux kernel space that attach to kernel events, allowing observation of actual network connections and system calls as they happen without modifying applications</li>
+<li>eBPF reads application configuration files and environment variables to discover which services are configured as dependencies in deployment manifests</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. eBPF's power comes from operating in kernel space, where all network connections and system calls must pass regardless of the application making them. An eBPF program attached to the appropriate kernel events sees every network connection establishment, every socket operation, and every DNS lookup—without any cooperation from the application. This means even legacy applications with no observability instrumentation, third-party SaaS agents, and background processes are visible. The discovered connections represent actual communication patterns, not documented or intended ones.</p>
+<p><strong>Concept Tested:</strong> eBPF / Extended Berkeley Packet Filter / Automated Discovery</p>
+</details>
+<hr />
+<h4 id="5-automated-discovery-combines-multiple-complementary-techniques-rather-than-relying-on-a-single-method-why-is-this-multi-source-approach-essential-for-comprehensive-graph-accuracy">5. Automated discovery combines multiple complementary techniques rather than relying on a single method. Why is this multi-source approach essential for comprehensive graph accuracy?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Regulatory compliance frameworks require at least three independent discovery methods before infrastructure data can be used for compliance reporting</li>
+<li>Different discovery methods have different blind spots—network scanning finds devices but misses application-layer dependencies, while traces reveal service calls but may miss infrastructure relationships—so combining sources achieves coverage no single method can</li>
+<li>Multiple discovery sources generate redundant data that graph databases require for consistency validation before accepting new nodes and edges</li>
+<li>Using multiple sources increases discovery throughput by distributing scanning tasks across agents, reducing the time required to complete a full inventory</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Each discovery technique has inherent coverage gaps. Network SNMP/LLDP scanning discovers physical devices and their connections but knows nothing about which application processes run on them or how those processes depend on each other. OpenTelemetry traces reveal service-to-service calls but only for instrumented applications. eBPF discovers actual network connections but may not know the business purpose of each connection. Cloud APIs provide authoritative resource inventories but only for their own platform. Combining these sources produces a graph where each method's blind spots are covered by others, achieving the comprehensive accuracy that no single method can provide.</p>
+<p><strong>Concept Tested:</strong> Auto-Discovery / Automated Discovery</p>
+</details>
+<hr />
+<h4 id="6-network-topology-and-service-topology-provide-complementary-but-distinct-views-of-it-infrastructure-which-scenario-illustrates-a-case-where-service-topology-is-critical-but-network-topology-alone-is-insufficient">6. Network topology and service topology provide complementary but distinct views of IT infrastructure. Which scenario illustrates a case where service topology is critical but network topology alone is insufficient?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Determining which physical switches to replace during a data center hardware refresh project</li>
+<li>Identifying which microservices will be impacted when an API gateway is updated to a new version</li>
+<li>Planning cable routes for new server installations in a colocation facility</li>
+<li>Verifying that redundant network paths exist between primary and backup data centers</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. API gateway version updates affect the microservices that call through that gateway—a software dependency relationship. Network topology shows physical connections between devices but cannot reveal which microservices route API calls through a specific API gateway instance, what authentication protocols they use, or what behavior changes in the new version might break. Service topology—discovered through distributed traces and service mesh telemetry—maps these application-layer dependencies that determine the blast radius of software changes. The other options (cable routing, hardware refresh, redundant paths) are inherently physical/network-layer questions where network topology is the appropriate view.</p>
+<p><strong>Concept Tested:</strong> Network Topology / Service Topology</p>
+</details>
+<hr />
+<h4 id="7-dynamic-topology-is-contrasted-with-static-dependency-maps-in-the-context-of-cloud-native-infrastructure-what-specific-capability-makes-dynamic-topology-essential-for-kubernetes-environments">7. Dynamic topology is contrasted with static dependency maps in the context of cloud-native infrastructure. What specific capability makes dynamic topology essential for Kubernetes environments?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Dynamic topology supports three-dimensional visualization of pod relationships that static maps cannot render in two dimensions</li>
+<li>Kubernetes pod instances are created and destroyed constantly based on scaling and rolling deployments, making topology change at a rate where static maps become stale within minutes—dynamic topology uses Kubernetes watch APIs to reflect these changes in near real-time</li>
+<li>Dynamic topology encrypts dependency information using rotating keys that static map formats cannot support</li>
+<li>Kubernetes requires dynamic topology because its network policy engine will reject static map configurations that do not match real-time pod state</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Kubernetes environments are characterized by rapid, continuous change: auto-scalers add and remove pod replicas based on load, rolling deployments replace old pod versions with new ones, and failed pods are automatically rescheduled. A static dependency map created at 9 AM may be significantly wrong by 9:15 AM. Dynamic topology addresses this by subscribing to the Kubernetes watch API, which delivers real-time notifications of every pod creation, termination, and state change. The graph is updated automatically within seconds of each change, ensuring the topology remains accurate even in highly dynamic environments.</p>
+<p><strong>Concept Tested:</strong> Dynamic Topology</p>
+</details>
+<hr />
+<h4 id="8-configuration-drift-is-described-as-particularly-dangerous-in-it-environments-which-characteristic-of-configuration-drift-makes-it-more-hazardous-than-other-types-of-it-problems">8. Configuration drift is described as particularly dangerous in IT environments. Which characteristic of configuration drift makes it more hazardous than other types of IT problems?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Configuration drift causes immediate, noticeable performance degradation that typically triggers monitoring alerts within seconds of the first deviation</li>
+<li>Configuration drift creates security vulnerabilities, compliance violations, and operational inconsistencies that are invisible until an audit, security breach, or incident exposes them—allowing undetected risk to accumulate over time</li>
+<li>Configuration drift is irreversible once it occurs, because the original baseline configuration cannot be restored without a complete system rebuild</li>
+<li>Configuration drift only affects cloud infrastructure because on-premises systems use hardware-enforced configuration locking that prevents unauthorized changes</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Drift's primary danger is its invisibility. A server missing a security patch, a firewall rule that was temporarily opened and never closed, or an application configured to point to a test database instead of production may operate normally for months—passing monitoring checks, serving requests, and appearing healthy—while creating a widening security or compliance exposure. The problem is discovered only when an attacker exploits the gap, when a compliance audit reveals the deviation, or when the misconfiguration triggers an incident under specific conditions. This delayed discovery means organizations are often operating with significantly more risk than they realize.</p>
+<p><strong>Concept Tested:</strong> Configuration Drift / Drift Detection</p>
+</details>
+<hr />
+<h4 id="9-a-drift-detection-system-compares-actual-server-configurations-against-baseline-definitions-stored-in-infrastructure-as-code-terraform-templates-a-deviation-is-found-a-production-server-has-an-additional-open-port-8443-not-present-in-the-terraform-template-how-does-it-management-graph-context-enhance-the-response-to-this-alert">9. A drift detection system compares actual server configurations against baseline definitions stored in infrastructure-as-code (Terraform templates). A deviation is found: a production server has an additional open port (8443) not present in the Terraform template. How does IT management graph context enhance the response to this alert?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The graph identifies which Terraform module contains the port definition, enabling engineers to update the template to match the drifted configuration and close the alert</li>
+<li>The graph traversal reveals which business services are exposed through this server, enabling risk prioritization—a port deviation on a server backing a revenue-critical business service demands a faster response than one on a low-priority internal tool</li>
+<li>The graph generates a network diagram showing the physical path from the internet to the drifted port, enabling network engineers to trace the exact cable route for remediation</li>
+<li>The graph calculates the age of the Terraform template, enabling engineers to determine whether the deviation predates the template or was introduced after it was created</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Drift detection identifies that a deviation exists; IT management graph context determines how urgently it must be remediated. Not all servers carry equal business risk—a misconfigured port on a server backing a healthcare patient records application that touches 50,000 patient records and supports a Tier-1 HIPAA-covered business service is an emergency. The same deviation on an internal development tool used by three engineers may be resolved in the next sprint. Graph traversal from the drifted server upward through applications and business services, combining topology with business impact properties, provides the risk context that converts a raw alert into an appropriately prioritized action.</p>
+<p><strong>Concept Tested:</strong> Drift Detection / Configuration Drift</p>
+</details>
+<hr />
+<h4 id="10-an-organization-achieves-98-graph-accuracy-for-its-it-management-graph-using-automated-discovery-compared-to-40-50-accuracy-with-its-previous-manually-maintained-cmdb-which-combination-of-automated-discovery-techniques-most-directly-explains-this-accuracy-improvement">10. An organization achieves 98% graph accuracy for its IT management graph using automated discovery, compared to 40-50% accuracy with its previous manually maintained CMDB. Which combination of automated discovery techniques most directly explains this accuracy improvement?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Hiring more experienced CMDB administrators who apply stricter data entry validation and conduct more frequent manual audits of configuration item records</li>
+<li>Switching from a relational database to a native graph database, which enforces referential integrity constraints that prevent inaccurate relationship records from being stored</li>
+<li>Continuous observation of actual infrastructure behavior through eBPF network monitoring, OpenTelemetry traces, and cloud platform APIs—replacing documentation of intended configuration with evidence of actual current state</li>
+<li>Implementing JSON Schema validation on all incoming CMDB records, which rejects entries that do not conform to the defined schema before they can be stored</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. The accuracy gap between manual and automated approaches stems from their fundamental data sources. Manual CMDBs document intended or remembered configuration—how someone thinks the system is configured, often weeks or months after the actual configuration was deployed. Automated discovery observes actual behavior: eBPF captures real network connections happening right now, OpenTelemetry traces record actual service calls, and cloud APIs return authoritative resource states. When a developer deploys a new microservice that immediately begins calling an undocumented database, automated discovery detects and records the relationship within seconds. No human intervention is needed, no ticket must be filed, and the graph reflects reality rather than documentation.</p>
+<p><strong>Concept Tested:</strong> Automated Discovery / Auto-Discovery</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../11-compliance-risk-and-security/" class="md-footer__link md-footer__link--next" aria-label="Next: Content">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>

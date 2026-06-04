@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/04-graph-theory-and-database-foundations/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../05-graph-database-technologies/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/04-graph-theory-and-database-foundations/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/04-graph-theory-and-database-foundations/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/04-graph-theory-and-database-foundations/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-graph-theory-and-graph-database-foundations" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 4 - Graph Theory and Graph Database Foundations
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-in-graph-database-terminology-what-is-the-key-architectural-difference-that-allows-graph-databases-to-outperform-relational-databases-on-multi-hop-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. In graph database terminology, what is the key architectural difference that allows graph databases to outperform relational databases on multi-hop queries?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-what-is-a-property-graph-and-what-three-components-define-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. What is a property graph, and what three components define it?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-what-distinguishes-a-directed-acyclic-graph-dag-from-a-general-directed-graph-and-why-does-this-matter-for-it-dependency-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. What distinguishes a Directed Acyclic Graph (DAG) from a general directed graph, and why does this matter for IT dependency management?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-which-graph-traversal-algorithm-guarantees-finding-the-shortest-path-fewest-hops-between-two-nodes-in-an-unweighted-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Which graph traversal algorithm guarantees finding the shortest path (fewest hops) between two nodes in an unweighted graph?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-an-it-management-team-needs-to-determine-which-business-services-will-be-impacted-if-a-specific-database-server-is-taken-offline-for-maintenance-which-graph-operation-best-supports-this-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. An IT management team needs to determine which business services will be impacted if a specific database server is taken offline for maintenance. Which graph operation best supports this analysis?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-how-does-depth-first-search-dfs-differ-from-breadth-first-search-bfs-in-terms-of-memory-usage-and-its-suitability-for-different-graph-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. How does Depth-First Search (DFS) differ from Breadth-First Search (BFS) in terms of memory usage and its suitability for different graph problems?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-in-a-property-graph-what-is-the-advantage-of-storing-properties-directly-on-edges-relationships-rather-than-requiring-a-separate-junction-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. In a property graph, what is the advantage of storing properties directly on edges (relationships) rather than requiring a separate junction table?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-a-software-deployment-system-must-determine-a-safe-order-to-deploy-12-microservices-with-complex-dependencies-which-graph-concept-enables-this-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. A software deployment system must determine a safe order to deploy 12 microservices with complex dependencies. Which graph concept enables this analysis?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-which-of-the-following-best-illustrates-an-undirected-relationship-in-an-it-management-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Which of the following best illustrates an UNDIRECTED relationship in an IT management graph?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-a-property-graph-node-representing-a-linux-server-and-another-node-representing-a-windows-server-are-stored-in-the-same-graph-database-the-linux-server-node-has-properties-for-kernel_version-and-package_manager-while-the-windows-server-node-has-properties-for-service_pack-and-registry_path-what-does-this-illustrate-about-property-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. A property graph node representing a Linux server and another node representing a Windows server are stored in the same graph database. The Linux server node has properties for kernel_version and package_manager, while the Windows server node has properties for service_pack and registry_path. What does this illustrate about property graphs?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-graph-database-technologies/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-graph-traversal-and-dependency-analysis/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-data-quality-and-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../10-observability-and-automated-discovery/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../11-compliance-risk-and-security/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../12-digital-transformation-and-advanced-topics/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-in-graph-database-terminology-what-is-the-key-architectural-difference-that-allows-graph-databases-to-outperform-relational-databases-on-multi-hop-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. In graph database terminology, what is the key architectural difference that allows graph databases to outperform relational databases on multi-hop queries?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-what-is-a-property-graph-and-what-three-components-define-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. What is a property graph, and what three components define it?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-what-distinguishes-a-directed-acyclic-graph-dag-from-a-general-directed-graph-and-why-does-this-matter-for-it-dependency-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. What distinguishes a Directed Acyclic Graph (DAG) from a general directed graph, and why does this matter for IT dependency management?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-which-graph-traversal-algorithm-guarantees-finding-the-shortest-path-fewest-hops-between-two-nodes-in-an-unweighted-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Which graph traversal algorithm guarantees finding the shortest path (fewest hops) between two nodes in an unweighted graph?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-an-it-management-team-needs-to-determine-which-business-services-will-be-impacted-if-a-specific-database-server-is-taken-offline-for-maintenance-which-graph-operation-best-supports-this-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. An IT management team needs to determine which business services will be impacted if a specific database server is taken offline for maintenance. Which graph operation best supports this analysis?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-how-does-depth-first-search-dfs-differ-from-breadth-first-search-bfs-in-terms-of-memory-usage-and-its-suitability-for-different-graph-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. How does Depth-First Search (DFS) differ from Breadth-First Search (BFS) in terms of memory usage and its suitability for different graph problems?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-in-a-property-graph-what-is-the-advantage-of-storing-properties-directly-on-edges-relationships-rather-than-requiring-a-separate-junction-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. In a property graph, what is the advantage of storing properties directly on edges (relationships) rather than requiring a separate junction table?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-a-software-deployment-system-must-determine-a-safe-order-to-deploy-12-microservices-with-complex-dependencies-which-graph-concept-enables-this-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. A software deployment system must determine a safe order to deploy 12 microservices with complex dependencies. Which graph concept enables this analysis?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-which-of-the-following-best-illustrates-an-undirected-relationship-in-an-it-management-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Which of the following best illustrates an UNDIRECTED relationship in an IT management graph?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-a-property-graph-node-representing-a-linux-server-and-another-node-representing-a-windows-server-are-stored-in-the-same-graph-database-the-linux-server-node-has-properties-for-kernel_version-and-package_manager-while-the-windows-server-node-has-properties-for-service_pack-and-registry_path-what-does-this-illustrate-about-property-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. A property graph node representing a Linux server and another node representing a Windows server are stored in the same graph database. The Linux server node has properties for kernel_version and package_manager, while the Windows server node has properties for service_pack and registry_path. What does this illustrate about property graphs?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/04-graph-theory-and-database-foundations/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-graph-theory-and-graph-database-foundations">Quiz: Graph Theory and Graph Database Foundations</h1>
+<p>Test your understanding of graph theory concepts, graph database structures, and traversal algorithms with these review questions.</p>
+<hr />
+<h4 id="1-in-graph-database-terminology-what-is-the-key-architectural-difference-that-allows-graph-databases-to-outperform-relational-databases-on-multi-hop-queries">1. In graph database terminology, what is the key architectural difference that allows graph databases to outperform relational databases on multi-hop queries?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Graph databases store all data in memory, eliminating disk I/O entirely during query execution</li>
+<li>Graph databases use index-free adjacency, storing direct pointers from each node to its connected neighbors rather than requiring index lookups</li>
+<li>Graph databases compress relationship data so that queries on connected data require less bandwidth than relational joins</li>
+<li>Graph databases automatically partition data across multiple servers, distributing join workloads in parallel</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Index-free adjacency is the architectural foundation of graph database performance. Each node stores direct pointers to its neighboring nodes, so traversing from one node to the next is a constant-time O(1) operation following a pointer. Relational databases must perform index lookups or table scans at each join step, causing performance to degrade as hop count increases.</p>
+<p><strong>Concept Tested:</strong> Graph Database</p>
+</details>
+<hr />
+<h4 id="2-what-is-a-property-graph-and-what-three-components-define-it">2. What is a property graph, and what three components define it?</h4>
+<div class="upper-alpha">
+<ol>
+<li>A graph that uses property-based access control to restrict which users can view which nodes and edges</li>
+<li>A graph model consisting of nodes, edges, and key-value properties attached to both nodes and edges</li>
+<li>A graph where all nodes must have the same set of required properties, enforced by a strict schema</li>
+<li>A specialized graph for tracking intellectual property assets, using directed edges to represent ownership chains</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. A property graph consists of three components: nodes (representing entities), edges (representing relationships between entities), and properties (key-value pairs attached to both nodes and edges). This simple but expressive model allows nodes to carry attributes like hostname and OS version, while edges carry contextual metadata like criticality scores and dependency types—all without a rigid schema.</p>
+<p><strong>Concept Tested:</strong> Property Graph</p>
+</details>
+<hr />
+<h4 id="3-what-distinguishes-a-directed-acyclic-graph-dag-from-a-general-directed-graph-and-why-does-this-matter-for-it-dependency-management">3. What distinguishes a Directed Acyclic Graph (DAG) from a general directed graph, and why does this matter for IT dependency management?</h4>
+<div class="upper-alpha">
+<ol>
+<li>A DAG requires that all edges point in the same direction (left-to-right), while directed graphs allow edges in any direction</li>
+<li>A DAG allows at most one path between any two nodes, while a directed graph allows multiple paths between nodes</li>
+<li>A DAG contains no cycles, meaning you cannot follow directed edges from a node and return to that same node, preventing circular dependencies</li>
+<li>A DAG limits the maximum number of edges per node to avoid complex dependency chains that are difficult to analyze</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. A DAG is a directed graph with no cycles—you cannot start at any node and follow directed edges back to the same starting node. For IT dependency management, this is critical because cycles would create contradictions: which component deploys first if A depends on B and B depends on A? DAGs ensure clean dependency hierarchies that support topological sorting, deployment orchestration, and impact analysis.</p>
+<p><strong>Concept Tested:</strong> Directed Acyclic Graph</p>
+</details>
+<hr />
+<h4 id="4-which-graph-traversal-algorithm-guarantees-finding-the-shortest-path-fewest-hops-between-two-nodes-in-an-unweighted-graph">4. Which graph traversal algorithm guarantees finding the shortest path (fewest hops) between two nodes in an unweighted graph?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Depth-First Search, because it follows each branch to its deepest point before backtracking</li>
+<li>Breadth-First Search, because it explores all nodes at the current distance before moving to nodes farther away</li>
+<li>Topological Sort, because it orders nodes by dependency depth and naturally produces shortest paths</li>
+<li>Dijkstra's algorithm, because it is the only algorithm designed specifically for path length minimization</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Breadth-First Search explores all nodes at distance 1, then all nodes at distance 2, then distance 3, and so on. Because it processes nodes level by level, when it first reaches the target node, it has necessarily found the path with the fewest hops—any shorter path would have been found in an earlier level. Dijkstra's algorithm is needed for weighted graphs where edges have varying costs.</p>
+<p><strong>Concept Tested:</strong> Breadth-First Search</p>
+</details>
+<hr />
+<h4 id="5-an-it-management-team-needs-to-determine-which-business-services-will-be-impacted-if-a-specific-database-server-is-taken-offline-for-maintenance-which-graph-operation-best-supports-this-analysis">5. An IT management team needs to determine which business services will be impacted if a specific database server is taken offline for maintenance. Which graph operation best supports this analysis?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Topological sort, starting from the database node and ordering all nodes by dependency depth</li>
+<li>Shortest path algorithm, finding the minimum-hop route from the database to each business service</li>
+<li>Traversal following incoming edges (reverse dependency direction) from the database node upward through applications to business services</li>
+<li>Cycle detection algorithm, identifying all circular dependencies involving the database node</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. Dependencies typically flow from services down toward infrastructure (Service DEPENDS_ON App DEPENDS_ON Database). To find what is impacted by a database failure, you must traverse in the reverse direction—following incoming edges from the database upward through applications to business services. This "blast radius" analysis is one of the most common and valuable operations in graph-based IT management.</p>
+<p><strong>Concept Tested:</strong> Graph Traversal</p>
+</details>
+<hr />
+<h4 id="6-how-does-depth-first-search-dfs-differ-from-breadth-first-search-bfs-in-terms-of-memory-usage-and-its-suitability-for-different-graph-problems">6. How does Depth-First Search (DFS) differ from Breadth-First Search (BFS) in terms of memory usage and its suitability for different graph problems?</h4>
+<div class="upper-alpha">
+<ol>
+<li>DFS uses more memory than BFS because it must store all nodes at the current depth level simultaneously</li>
+<li>DFS uses less memory because it only tracks the current exploration path, while BFS must store all nodes at each depth level in a queue</li>
+<li>DFS and BFS use identical amounts of memory because they both visit every node in the graph exactly once</li>
+<li>BFS uses less memory because it terminates earlier by finding the target node on the first path it follows</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. DFS only needs to track the current path being explored (using a stack), so memory usage is proportional to the maximum path depth. BFS must store all nodes discovered at each level in a queue before processing the next level, which can require substantial memory for wide graphs with many nodes at the same depth. DFS is preferred when memory is constrained, while BFS is preferred when shortest paths matter.</p>
+<p><strong>Concept Tested:</strong> Depth-First Search</p>
+</details>
+<hr />
+<h4 id="7-in-a-property-graph-what-is-the-advantage-of-storing-properties-directly-on-edges-relationships-rather-than-requiring-a-separate-junction-table">7. In a property graph, what is the advantage of storing properties directly on edges (relationships) rather than requiring a separate junction table?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Edge properties enable the database to compress relationship data more efficiently than junction table rows</li>
+<li>Edge properties eliminate the need for relationship types, making queries simpler by treating all connections uniformly</li>
+<li>Edge properties capture contextual metadata about connections—such as criticality or last-verified date—without additional table joins during traversal</li>
+<li>Edge properties allow multiple nodes to share the same relationship instance, reducing storage duplication across the graph</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. In a relational model, a junction table row connecting two entities cannot directly carry metadata about the relationship without adding columns to that junction table, which then requires another join to retrieve. In a property graph, the edge itself carries key-value properties (like criticality: "HIGH" or last_tested: "2024-01-20") that are retrieved in the same operation as the traversal—no additional query or join step needed.</p>
+<p><strong>Concept Tested:</strong> Edge Property</p>
+</details>
+<hr />
+<h4 id="8-a-software-deployment-system-must-determine-a-safe-order-to-deploy-12-microservices-with-complex-dependencies-which-graph-concept-enables-this-analysis">8. A software deployment system must determine a safe order to deploy 12 microservices with complex dependencies. Which graph concept enables this analysis?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Shortest path algorithm, finding the fastest route through the dependency graph from first to last service</li>
+<li>Topological sorting of a DAG, producing a linear ordering where each service appears before all services that depend on it</li>
+<li>Betweenness centrality, identifying the microservice that most frequently appears on paths between other services</li>
+<li>Undirected graph traversal, treating all dependencies as bidirectional to find the most connected service</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Topological sorting works on Directed Acyclic Graphs to produce a linear ordering of nodes where every node appears before any node it points to (i.e., every dependency is deployed before the services that depend on it). This ensures that when a service is deployed, all its dependencies are already running. Topological sorting is one of the most practical applications of DAG theory in software and IT operations.</p>
+<p><strong>Concept Tested:</strong> Directed Acyclic Graph</p>
+</details>
+<hr />
+<h4 id="9-which-of-the-following-best-illustrates-an-undirected-relationship-in-an-it-management-graph">9. Which of the following best illustrates an UNDIRECTED relationship in an IT management graph?</h4>
+<div class="upper-alpha">
+<ol>
+<li>An application DEPENDS_ON a database, because the dependency flows from the application to the database and not vice versa</li>
+<li>A server HOSTS an application, because hosting is a one-way relationship from infrastructure to software</li>
+<li>Two network switches are CONNECTED_TO each other, because packets can flow in either direction between them</li>
+<li>A team MANAGES an application, because management authority flows from the team to the asset it oversees</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>C</strong>. A network connection between two switches is symmetric—traffic flows in both directions, and neither switch is inherently the "source" or "target" of the connection. This makes it a natural undirected relationship. The other options (DEPENDS_ON, HOSTS, MANAGES) are all directional: the relationship has clear asymmetric semantics where reversing the direction would convey a completely different and incorrect meaning.</p>
+<p><strong>Concept Tested:</strong> Undirected Graph</p>
+</details>
+<hr />
+<h4 id="10-a-property-graph-node-representing-a-linux-server-and-another-node-representing-a-windows-server-are-stored-in-the-same-graph-database-the-linux-server-node-has-properties-for-kernel_version-and-package_manager-while-the-windows-server-node-has-properties-for-service_pack-and-registry_path-what-does-this-illustrate-about-property-graphs">10. A property graph node representing a Linux server and another node representing a Windows server are stored in the same graph database. The Linux server node has properties for kernel_version and package_manager, while the Windows server node has properties for service_pack and registry_path. What does this illustrate about property graphs?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Property graphs require separate node types for each operating system because nodes of the same label cannot have different properties</li>
+<li>Property graphs support heterogeneous data naturally, allowing different node instances to have different sets of properties without schema conflicts</li>
+<li>Property graphs enforce that all nodes with the same label must have exactly the same set of properties to maintain data consistency</li>
+<li>Property graphs store OS-specific properties in a separate metadata table linked to the node by foreign key reference</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. One of the key advantages of property graphs is their ability to accommodate heterogeneous data. Two nodes with the same label (e.g., :Server) can have completely different sets of properties without any schema conflict or NULL padding. This flexibility is particularly valuable for IT infrastructure, where different device types, vendors, and configurations require tracking different attributes—something that requires sparse tables or complex EAV patterns in relational databases.</p>
+<p><strong>Concept Tested:</strong> Node Property</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../05-graph-database-technologies/" class="md-footer__link md-footer__link--next" aria-label="Next: Content">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>

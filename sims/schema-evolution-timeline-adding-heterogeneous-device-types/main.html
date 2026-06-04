@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Schema Evolution Timeline: Heterogeneous Device Types</title>
+    <script src="https://unpkg.com/vis-timeline/standalone/umd/vis-timeline-graph2d.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-timeline/styles/vis-timeline-graph2d.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        #container { width: 100%; max-width: 960px; margin: 0 auto; padding: 10px; background: white; }
+        h1 { font-size: 15px; color: #1a3a6c; text-align: center; margin-bottom: 4px; }
+        .subtitle { font-size: 11px; color: #666; text-align: center; margin-bottom: 8px; }
+        #timeline { height: 240px; border: 1px solid #dee2e6; border-radius: 6px; }
+        #detail-panel {
+            margin-top: 10px; padding: 12px; border-radius: 6px;
+            border: 1px solid #dee2e6; font-size: 12px; line-height: 1.6;
+            min-height: 140px; transition: background 0.3s;
+        }
+        #detail-panel h3 { font-size: 13px; margin-bottom: 6px; }
+        #detail-panel pre {
+            background: #f5f5f5; border: 1px solid #e0e0e0; border-radius: 4px;
+            padding: 8px; font-size: 10px; overflow-x: auto; margin-top: 6px;
+            font-family: 'Courier New', monospace;
+        }
+        .legend { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 8px; font-size: 11px; }
+        .legend-item { display: flex; align-items: center; gap: 5px; }
+        .legend-dot { width: 12px; height: 12px; border-radius: 2px; }
+        .vis-item.clean   { background: #bbdefb !important; border-color: #1565c0 !important; color: #0d47a1 !important; }
+        .vis-item.warning { background: #fff9c4 !important; border-color: #f9a825 !important; color: #5d4037 !important; }
+        .vis-item.crisis  { background: #ffcdd2 !important; border-color: #c62828 !important; color: #7f0000 !important; }
+        .vis-item.solution{ background: #c8e6c9 !important; border-color: #2e7d32 !important; color: #1b5e20 !important; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>CMDB Schema Evolution: Adding Heterogeneous Device Types</h1>
+        <div class="subtitle">How relational schemas struggle as IT infrastructure grows — click an event for details</div>
+        <div class="legend">
+            <div class="legend-item"><div class="legend-dot" style="background:#1565c0"></div> Clean Schema</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#f9a825"></div> Growing Complexity</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#c62828"></div> Crisis / Performance</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#2e7d32"></div> Solution</div>
+        </div>
+        <div id="timeline"></div>
+        <div id="detail-panel" style="background:#f0f4ff;border-color:#b3c8f0">
+            <h3>Click any event on the timeline for details</h3>
+            <p>This timeline shows how a simple relational CMDB schema for servers gradually became unmanageable
+            as new device types (switches, storage, IoT) were added, ultimately driving the decision to migrate to a graph database.</p>
+        </div>
+    </div>
+    <script src="schema-evolution-timeline-adding-heterogeneous-device-types.js"></script>
+</body>
+</html>

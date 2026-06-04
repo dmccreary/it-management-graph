@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Exception Reporting Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; }
+        #container { width: 100%; max-width: 1000px; margin: 0 auto; padding: 10px; }
+        .header { background: #1E3A5F; color: white; padding: 10px 16px; border-radius: 8px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+        .header h1 { font-size: 16px; }
+        .header .sub { font-size: 11px; opacity: 0.75; }
+        .header .date { font-size: 12px; opacity: 0.9; }
+        .summary-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
+        .card { background: white; border-radius: 8px; padding: 12px; border-left: 4px solid; }
+        .card-total  { border-color: #1976d2; }
+        .card-crit   { border-color: #e53935; }
+        .card-age    { border-color: #f57f17; }
+        .card-rate   { border-color: #43a047; }
+        .card .big   { font-size: 28px; font-weight: 700; color: #1a3a6c; }
+        .card .lbl   { font-size: 11px; color: #666; }
+        .card .trend { font-size: 11px; font-weight: 600; margin-top: 3px; }
+        .trend-good { color: #43a047; }
+        .trend-warn { color: #f57f17; }
+        .charts { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+        .chart-panel { background: white; border-radius: 8px; padding: 12px; }
+        .chart-panel h3 { font-size: 12px; color: #1a3a6c; margin-bottom: 8px; font-weight: 600; }
+        canvas { display: block; }
+    </style>
+</head>
+<body>
+<div id="container">
+    <div class="header">
+        <div>
+            <div class="h1">IT Management Graph — Governance Dashboard</div>
+            <div class="sub">Business Rule Exception Report</div>
+        </div>
+        <div class="date">As of: December 15, 2024</div>
+    </div>
+    <div class="summary-cards">
+        <div class="card card-total">
+            <div class="big">247</div>
+            <div class="lbl">Total Exceptions</div>
+            <div class="trend trend-good">↓ 8% from last month</div>
+        </div>
+        <div class="card card-crit">
+            <div class="big" style="color:#e53935">12</div>
+            <div class="lbl">Critical Exceptions</div>
+            <div class="trend trend-good">↓ 6 from last month</div>
+        </div>
+        <div class="card card-age">
+            <div class="big" style="color:#f57f17">42d</div>
+            <div class="lbl">Average Age</div>
+            <div class="trend trend-warn">↑ 3 days from last month</div>
+        </div>
+        <div class="card card-rate">
+            <div class="big" style="color:#43a047">18</div>
+            <div class="lbl">Remediated / Month</div>
+            <div class="trend trend-good">↑ 22% from last month</div>
+        </div>
+    </div>
+    <div class="charts">
+        <div class="chart-panel">
+            <h3>Exceptions by Severity</h3>
+            <canvas id="donut-chart" height="180"></canvas>
+        </div>
+        <div class="chart-panel">
+            <h3>Top Violated Rules (Count)</h3>
+            <canvas id="bar-chart" height="180"></canvas>
+        </div>
+        <div class="chart-panel">
+            <h3>12-Month Trend by Severity</h3>
+            <canvas id="line-chart" height="180"></canvas>
+        </div>
+    </div>
+</div>
+<script src="exception-reporting-dashboard-mockup.js"></script>
+</body>
+</html>

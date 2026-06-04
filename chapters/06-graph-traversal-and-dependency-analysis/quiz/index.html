@@ -1,0 +1,2189 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/it-management-graph/chapters/06-graph-traversal-and-dependency-analysis/quiz/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../07-business-services-and-portfolio/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quiz - IT Management with Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-W7BFLBRXZ9"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-W7BFLBRXZ9",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-W7BFLBRXZ9",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  property="og:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/06-graph-traversal-and-dependency-analysis/quiz.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/it-management-graph/chapters/06-graph-traversal-and-dependency-analysis/quiz/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Quiz - IT Management with Graphs" >
+      
+        <meta  name="twitter:description"  content="An in-depth course on IT management using graph databases, covering ITIL, configuration management, asset management, and advanced graph techniques." >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/it-management-graph/assets/images/social/chapters/06-graph-traversal-and-dependency-analysis/quiz.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quiz-graph-traversal-and-dependency-analysis" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IT Management with Graphs" class="md-header__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IT Management with Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quiz
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IT Management with Graphs" class="md-nav__button md-logo" aria-label="IT Management with Graphs" data-md-component="logo">
+      
+  <img src="../../../img/logo.png" alt="logo">
+
+    </a>
+    IT Management with Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/it-management-graph" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-intro-to-itil-and-config-mgmt/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 1 - Introduction to ITIL and Configuration Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-it-asset-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 2 - IT Asset Management Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-relational-database-fundamentals/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 3 - Relational Database Fundamentals
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-graph-theory-and-database-foundations/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 4 - Graph Theory and Graph Database Foundations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-graph-database-technologies/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 5 - Graph Database Technologies and Query Languages
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Ch 6 - Graph Traversal and Dependency Analysis
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_7">
+            <span class="md-nav__icon md-icon"></span>
+            Ch 6 - Graph Traversal and Dependency Analysis
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quiz
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-is-the-distinction-between-an-upstream-dependency-and-a-downstream-dependency-when-analyzing-an-application-component" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. What is the distinction between an upstream dependency and a downstream dependency when analyzing an application component?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-database-server-hosts-three-production-databases-that-are-dependencies-for-seven-applications-which-together-support-four-tier-1-business-services-what-does-blast-radius-refer-to-in-this-scenario" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. A database server hosts three production databases that are dependencies for seven applications, which together support four Tier-1 business services. What does "blast radius" refer to in this scenario?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-during-a-production-incident-a-graph-based-root-cause-analysis-query-returns-multiple-upstream-components-marked-as-degraded-or-failed-why-are-the-components-farthest-upstream-most-likely-to-be-the-root-cause" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. During a production incident, a graph-based root cause analysis query returns multiple upstream components marked as DEGRADED or FAILED. Why are the components farthest upstream most likely to be the root cause?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-differentiates-a-change-impact-assessment-from-general-impact-analysis-in-it-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. What differentiates a Change Impact Assessment from general Impact Analysis in IT operations?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-a-dependency-chain-is-found-between-a-business-service-and-a-server-spanning-7-hops-why-does-a-longer-dependency-chain-represent-greater-architectural-fragility" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. A dependency chain is found between a business service and a server spanning 7 hops. Why does a longer dependency chain represent greater architectural fragility?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-which-of-the-following-describes-a-circular-dependency-and-what-problem-does-it-create-for-deployment-ordering" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Which of the following describes a circular dependency, and what problem does it create for deployment ordering?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-how-does-service-mapping-differ-from-business-service-mapping-and-why-does-the-distinction-matter-for-incident-response-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. How does service mapping differ from business service mapping, and why does the distinction matter for incident response communication?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-what-is-configuration-drift-and-why-is-it-particularly-dangerous-for-it-security-and-compliance" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. What is configuration drift, and why is it particularly dangerous for IT security and compliance?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-dynamic-topology-differs-from-a-static-dependency-map-in-which-important-way" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Dynamic topology differs from a static dependency map in which important way?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-a-graph-query-identifies-that-the-same-database-component-appears-in-the-dependency-chains-of-both-a-tier-1-customer-facing-business-service-and-an-internal-reporting-application-why-is-this-information-architecturally-significant" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. A graph query identifies that the same database component appears in the dependency chains of both a Tier-1 customer-facing business service and an internal reporting application. Why is this information architecturally significant?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-business-services-and-portfolio/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 7 - Business Services and IT Portfolio Management
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-data-quality-and-management/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 8 - Data Quality and Data Management Excellence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../09-query-performance-and-real-time-ops/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 9 - Query Performance and Real-Time Operations
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../10-observability-and-automated-discovery/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 10 - Observability, Monitoring, and Automated Discovery
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../11-compliance-risk-and-security/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 11 - Compliance, Risk Management, and Security
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../12-digital-transformation-and-advanced-topics/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Ch 12 - Digital Transformation and Advanced Topics
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../checklist/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Checklist
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../code-highlight-test/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Code Highlight Test
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../book-metrics/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Book Metrics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../details-analysis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Details Analysis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-is-the-distinction-between-an-upstream-dependency-and-a-downstream-dependency-when-analyzing-an-application-component" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. What is the distinction between an upstream dependency and a downstream dependency when analyzing an application component?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-database-server-hosts-three-production-databases-that-are-dependencies-for-seven-applications-which-together-support-four-tier-1-business-services-what-does-blast-radius-refer-to-in-this-scenario" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. A database server hosts three production databases that are dependencies for seven applications, which together support four Tier-1 business services. What does "blast radius" refer to in this scenario?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-during-a-production-incident-a-graph-based-root-cause-analysis-query-returns-multiple-upstream-components-marked-as-degraded-or-failed-why-are-the-components-farthest-upstream-most-likely-to-be-the-root-cause" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. During a production incident, a graph-based root cause analysis query returns multiple upstream components marked as DEGRADED or FAILED. Why are the components farthest upstream most likely to be the root cause?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-differentiates-a-change-impact-assessment-from-general-impact-analysis-in-it-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. What differentiates a Change Impact Assessment from general Impact Analysis in IT operations?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-a-dependency-chain-is-found-between-a-business-service-and-a-server-spanning-7-hops-why-does-a-longer-dependency-chain-represent-greater-architectural-fragility" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. A dependency chain is found between a business service and a server spanning 7 hops. Why does a longer dependency chain represent greater architectural fragility?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-which-of-the-following-describes-a-circular-dependency-and-what-problem-does-it-create-for-deployment-ordering" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Which of the following describes a circular dependency, and what problem does it create for deployment ordering?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-how-does-service-mapping-differ-from-business-service-mapping-and-why-does-the-distinction-matter-for-incident-response-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. How does service mapping differ from business service mapping, and why does the distinction matter for incident response communication?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-what-is-configuration-drift-and-why-is-it-particularly-dangerous-for-it-security-and-compliance" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. What is configuration drift, and why is it particularly dangerous for IT security and compliance?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-dynamic-topology-differs-from-a-static-dependency-map-in-which-important-way" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Dynamic topology differs from a static dependency map in which important way?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-a-graph-query-identifies-that-the-same-database-component-appears-in-the-dependency-chains-of-both-a-tier-1-customer-facing-business-service-and-an-internal-reporting-application-why-is-this-information-architecturally-significant" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. A graph query identifies that the same database component appears in the dependency chains of both a Tier-1 customer-facing business service and an internal reporting application. Why is this information architecturally significant?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/it-management-graph/blob/master/docs/chapters/06-graph-traversal-and-dependency-analysis/quiz.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quiz-graph-traversal-and-dependency-analysis">Quiz: Graph Traversal and Dependency Analysis</h1>
+<p>Test your understanding of dependency tracing, blast radius calculation, impact analysis, and configuration drift with these review questions.</p>
+<hr />
+<h4 id="1-what-is-the-distinction-between-an-upstream-dependency-and-a-downstream-dependency-when-analyzing-an-application-component">1. What is the distinction between an upstream dependency and a downstream dependency when analyzing an application component?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Upstream dependencies are those deployed to production, while downstream dependencies remain in staging or development environments</li>
+<li>Upstream dependencies are the components a given component depends on, while downstream dependencies are the components that depend on it</li>
+<li>Upstream dependencies exist only at the network layer, while downstream dependencies exist only at the application layer</li>
+<li>Upstream dependencies are defined in configuration files, while downstream dependencies are discovered automatically at runtime</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Upstream dependencies are the components that a given component requires in order to function—the things it calls or consumes. Downstream dependencies are the components that call or consume the given component. Tracing upstream from a failing application helps identify the root cause; tracing downstream from a failing component reveals which other services are impacted.</p>
+<p><strong>Concept Tested:</strong> Upstream Dependency / Downstream Dependency</p>
+</details>
+<hr />
+<h4 id="2-a-database-server-hosts-three-production-databases-that-are-dependencies-for-seven-applications-which-together-support-four-tier-1-business-services-what-does-blast-radius-refer-to-in-this-scenario">2. A database server hosts three production databases that are dependencies for seven applications, which together support four Tier-1 business services. What does "blast radius" refer to in this scenario?</h4>
+<div class="upper-alpha">
+<ol>
+<li>The physical area of the data center affected by a hardware failure in the server room</li>
+<li>The set of all downstream components—applications and business services—that would be affected if the database server fails</li>
+<li>The number of database backups that would need to be restored in the event of a disk failure</li>
+<li>The financial penalty incurred when a Tier-1 SLA is breached due to a server outage</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Blast radius is the complete set of downstream components affected by a component's failure. In this scenario, the blast radius of the database server includes all three databases, all seven applications that depend on those databases, and all four Tier-1 business services those applications support. Graph traversal calculates this automatically in milliseconds by following incoming dependency edges from the failed component upward.</p>
+<p><strong>Concept Tested:</strong> Blast Radius</p>
+</details>
+<hr />
+<h4 id="3-during-a-production-incident-a-graph-based-root-cause-analysis-query-returns-multiple-upstream-components-marked-as-degraded-or-failed-why-are-the-components-farthest-upstream-most-likely-to-be-the-root-cause">3. During a production incident, a graph-based root cause analysis query returns multiple upstream components marked as DEGRADED or FAILED. Why are the components farthest upstream most likely to be the root cause?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Components farther upstream have been deployed longer and accumulate more bugs over time</li>
+<li>Failures propagate downstream, so a component failing at depth N causes dependent components closer to the symptom to also show degraded health</li>
+<li>Graph databases discover components farther upstream first because they have fewer edges and are queried more quickly</li>
+<li>The farthest upstream components are always infrastructure-level servers, which fail more frequently than software components</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Failures propagate downstream through dependency relationships. When a root cause fails, it causes its dependent components (closer to the user-facing symptom) to also fail or degrade. Components nearest to the reported symptom are often showing effects rather than causes. A failing database (upstream) causes dependent applications (downstream) to throw errors—the application is showing a symptom, not the cause.</p>
+<p><strong>Concept Tested:</strong> Root Cause Analysis</p>
+</details>
+<hr />
+<h4 id="4-what-differentiates-a-change-impact-assessment-from-general-impact-analysis-in-it-operations">4. What differentiates a Change Impact Assessment from general Impact Analysis in IT operations?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Change Impact Assessment is performed after a change is deployed and any problems arise, while Impact Analysis is performed before any changes</li>
+<li>Change Impact Assessment is a proactive evaluation of proposed changes before implementation, while Impact Analysis is a general term for assessing consequences of any event including failures</li>
+<li>Change Impact Assessment is limited to hardware changes, while Impact Analysis covers software deployments and configuration updates</li>
+<li>Change Impact Assessment requires manual approval from a change advisory board, while Impact Analysis can be run automatically by monitoring tools</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Change Impact Assessment is specifically proactive—it evaluates proposed changes before they are implemented to identify which services, teams, and customers would be affected. General Impact Analysis is broader, encompassing assessment of any event's consequences including failures, outages, and capacity changes. Change Impact Assessment integrates with change management workflows to prevent "we didn't know this would break everything" incidents.</p>
+<p><strong>Concept Tested:</strong> Change Impact Assessment</p>
+</details>
+<hr />
+<h4 id="5-a-dependency-chain-is-found-between-a-business-service-and-a-server-spanning-7-hops-why-does-a-longer-dependency-chain-represent-greater-architectural-fragility">5. A dependency chain is found between a business service and a server spanning 7 hops. Why does a longer dependency chain represent greater architectural fragility?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Longer chains require more storage in the graph database, reducing query performance proportionally</li>
+<li>Each hop in the chain represents an additional potential failure point, and longer chains have a higher cumulative probability of experiencing at least one failure</li>
+<li>Dependency chains longer than 5 hops cannot be queried in real time, requiring batch analysis that delays incident response</li>
+<li>Business services and servers should always be in the same physical location, so any chain longer than 3 hops violates architecture standards</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Every hop in a dependency chain represents a component that could fail independently. If each component has 99.9% reliability, a 7-hop chain has an overall reliability of approximately 99.3% (0.999^7)—lower than any individual component. Longer chains also add latency, create more complex deployment ordering requirements, and make debugging more difficult. Shorter, simpler chains with fewer dependencies improve resilience.</p>
+<p><strong>Concept Tested:</strong> Dependency Chain</p>
+</details>
+<hr />
+<h4 id="6-which-of-the-following-describes-a-circular-dependency-and-what-problem-does-it-create-for-deployment-ordering">6. Which of the following describes a circular dependency, and what problem does it create for deployment ordering?</h4>
+<div class="upper-alpha">
+<ol>
+<li>A dependency that spans multiple data centers, requiring network latency tolerance in the dependent application</li>
+<li>A situation where component A depends on B, B depends on C, and C depends back on A, making it impossible to determine a safe deployment order without simultaneous deployment of all components in the cycle</li>
+<li>A dependency relationship that is duplicated in both directions—DEPENDS_ON from A to B and DEPENDS_ON from B to A as separate edge records</li>
+<li>A dependency where an application depends on a deprecated API version that is scheduled for removal in the next release</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. A circular dependency creates a logical deadlock for deployment ordering: you cannot deploy A before B is available, cannot deploy B before C is available, and cannot deploy C before A is available. This forces coordinated simultaneous deployment of all components in the cycle, which is complex and risky. Circular dependencies also complicate failure recovery and unit testing, and typically indicate architectural tight coupling that should be refactored.</p>
+<p><strong>Concept Tested:</strong> Circular Dependency</p>
+</details>
+<hr />
+<h4 id="7-how-does-service-mapping-differ-from-business-service-mapping-and-why-does-the-distinction-matter-for-incident-response-communication">7. How does service mapping differ from business service mapping, and why does the distinction matter for incident response communication?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Service mapping is performed manually by architects, while business service mapping is performed automatically by monitoring tools</li>
+<li>Service mapping documents how technical components connect to each other, while business service mapping connects those technical components to the business capabilities they deliver—enabling business-language impact communication during incidents</li>
+<li>Service mapping covers only internal services, while business service mapping includes external third-party services and cloud providers</li>
+<li>Service mapping creates visual diagrams, while business service mapping produces financial reports on service costs and return on investment</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Service mapping documents technical interdependencies—how services call each other, which applications depend on which databases. Business service mapping extends this by connecting the technical graph to business capabilities: "This database supports this application, which implements this technical service, which enables Online Banking." During incidents, this mapping allows teams to instantly translate "db-prod-01 is down" into "Online Banking is unavailable, impacting $150K/hour revenue and 50,000 customers"—information that drives executive decisions.</p>
+<p><strong>Concept Tested:</strong> Business Service Mapping</p>
+</details>
+<hr />
+<h4 id="8-what-is-configuration-drift-and-why-is-it-particularly-dangerous-for-it-security-and-compliance">8. What is configuration drift, and why is it particularly dangerous for IT security and compliance?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Configuration drift describes the gradual improvement of system configurations as administrators apply best practices over time, which can occasionally conflict with older compliance policies</li>
+<li>Configuration drift occurs when systems deviate from their intended configuration, potentially creating security vulnerabilities, inconsistent behavior, and compliance violations that are invisible until an audit or incident reveals them</li>
+<li>Configuration drift is a feature of modern infrastructure-as-code tools that allows configurations to adapt automatically to changing workload patterns without manual intervention</li>
+<li>Configuration drift refers to the latency introduced when configuration changes replicate across geographically distributed servers in a multi-region deployment</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. Configuration drift occurs when systems deviate from their intended state through manual changes, failed automation, or incomplete deployments. The danger lies in invisibility: a server missing security patches, a firewall with an extra open port, or an application pointing to the wrong endpoint may not cause immediate failures but creates security vulnerabilities, compliance violations, and unpredictable behavior. Drift detection in IT management graphs compares observed state against expected state to surface these hidden deviations proactively.</p>
+<p><strong>Concept Tested:</strong> Configuration Drift</p>
+</details>
+<hr />
+<h4 id="9-dynamic-topology-differs-from-a-static-dependency-map-in-which-important-way">9. Dynamic topology differs from a static dependency map in which important way?</h4>
+<div class="upper-alpha">
+<ol>
+<li>Dynamic topology uses three-dimensional visualizations, while static maps use flat two-dimensional diagrams</li>
+<li>Dynamic topology maintains accuracy through continuous automated discovery and updates, while static maps become outdated as infrastructure changes without corresponding documentation updates</li>
+<li>Dynamic topology is calculated on demand when an incident occurs, while static maps are precomputed and stored for quick access</li>
+<li>Dynamic topology covers only cloud resources that change frequently, while static maps document on-premises infrastructure that rarely changes</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. A static dependency map is a snapshot that becomes obsolete as infrastructure evolves—new services appear, relationships change, and components are decommissioned. Dynamic topology uses continuous automated discovery to keep the graph current, detecting new dependencies, modified configurations, and removed components in near real-time. This accuracy is critical for incident response, where decisions based on stale maps can send responders down the wrong diagnostic path.</p>
+<p><strong>Concept Tested:</strong> Dynamic Topology</p>
+</details>
+<hr />
+<h4 id="10-a-graph-query-identifies-that-the-same-database-component-appears-in-the-dependency-chains-of-both-a-tier-1-customer-facing-business-service-and-an-internal-reporting-application-why-is-this-information-architecturally-significant">10. A graph query identifies that the same database component appears in the dependency chains of both a Tier-1 customer-facing business service and an internal reporting application. Why is this information architecturally significant?</h4>
+<div class="upper-alpha">
+<ol>
+<li>It means the database needs to be documented separately in two different configuration management systems to satisfy compliance requirements for each application type</li>
+<li>It reveals a shared dependency that creates correlated risk—a database failure would simultaneously impact both the critical customer-facing service and the internal application, and any changes require coordination with both teams</li>
+<li>It indicates a data governance violation because customer data and internal reporting data should never share the same database infrastructure</li>
+<li>It shows that the database has been over-provisioned and could be split into two smaller databases to reduce costs</li>
+</ol>
+</div>
+<details class="question">
+<summary>Show Answer</summary>
+<p>The correct answer is <strong>B</strong>. When multiple services share a dependency, a failure in that dependency causes correlated failures—both services fail simultaneously rather than independently. This shared dependency also means any change to the database (patching, schema changes, performance tuning) must be coordinated with both application teams. The shared component may require a higher SLA than either individual service needs, since it serves both. Graph-based blast radius analysis reveals these shared dependencies that might otherwise be discovered only during an incident.</p>
+<p><strong>Concept Tested:</strong> Impact Analysis</p>
+</details>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Content">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../07-business-services-and-portfolio/" class="md-footer__link md-footer__link--next" aria-label="Next: Content">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Content
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../../js/extra.js"></script>
+      
+    
+  </body>
+</html>
