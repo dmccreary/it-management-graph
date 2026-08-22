@@ -1,7 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(/Users/dan/Documents/ws/it-management-graph/scripts/install-claude-skills.sh)",
+      "Bash(/Users/dan/Documents/ws/it-management-graph/scripts/install-ibook-skills.sh)",
       "Bash(cat:*)",
       "Bash(chmod:*)",
       "Bash(find:*)",
