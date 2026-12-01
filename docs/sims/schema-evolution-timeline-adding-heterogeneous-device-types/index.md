@@ -1,6 +1,6 @@
 ---
-title: Schema Evolution Timeline: Adding Heterogeneous Device Types
-description: Schema Evolution Timeline: Adding Heterogeneous Device Types
+title: "Schema Evolution Timeline: Adding Heterogeneous Device Types"
+description: "Schema Evolution Timeline: Adding Heterogeneous Device Types"
 status: scaffold
 library: TBD
 bloom_level: TBD

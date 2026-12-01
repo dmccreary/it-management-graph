@@ -1,6 +1,6 @@
 ---
-title: Application Portfolio Management Quadrant Visualization: Strategic Decision Matrix
-description: Application Portfolio Management Quadrant Visualization: Strategic Decision Matrix
+title: "Application Portfolio Management Quadrant Visualization: Strategic Decision Matrix"
+description: "Application Portfolio Management Quadrant Visualization: Strategic Decision Matrix"
 status: scaffold
 library: TBD
 bloom_level: TBD

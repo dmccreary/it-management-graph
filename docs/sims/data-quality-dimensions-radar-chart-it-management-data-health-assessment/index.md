@@ -1,6 +1,6 @@
 ---
-title: Data Quality Dimensions Radar Chart: IT Management Data Health Assessment
-description: Data Quality Dimensions Radar Chart: IT Management Data Health Assessment
+title: "Data Quality Dimensions Radar Chart: IT Management Data Health Assessment"
+description: "Data Quality Dimensions Radar Chart: IT Management Data Health Assessment"
 status: scaffold
 library: TBD
 bloom_level: TBD

@@ -1,6 +1,6 @@
 ---
-title: Graph Traversal Algorithm Comparison: DFS vs BFS
-description: Graph Traversal Algorithm Comparison: DFS vs BFS
+title: "Graph Traversal Algorithm Comparison: DFS vs BFS"
+description: "Graph Traversal Algorithm Comparison: DFS vs BFS"
 status: scaffold
 library: TBD
 bloom_level: TBD

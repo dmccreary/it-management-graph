@@ -1,6 +1,6 @@
 ---
-title: Query Performance Comparison: Graph vs Relational Databases
-description: Query Performance Comparison: Graph vs Relational Databases
+title: "Query Performance Comparison: Graph vs Relational Databases"
+description: "Query Performance Comparison: Graph vs Relational Databases"
 status: scaffold
 library: TBD
 bloom_level: TBD

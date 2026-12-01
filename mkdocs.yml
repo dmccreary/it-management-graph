@@ -59,6 +59,8 @@ nav:
     - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
     - Glossary Quality Report: learning-graph/glossary-quality-report.md
     - Quiz Generation Report: learning-graph/quiz-generation-report.md
+    - Book Metrics: learning-graph/book-metrics.md
+    - Chapter Metrics: learning-graph/chapter-metrics.md
   
   - MicroSims:
     - Introduction: sims/index.md
@@ -163,6 +165,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -187,7 +191,12 @@ plugins:
   - social
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
+
+exclude_docs: |
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
 
 markdown_extensions:
   - md_in_html

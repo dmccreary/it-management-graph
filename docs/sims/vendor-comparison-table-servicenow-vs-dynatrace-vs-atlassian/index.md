@@ -1,6 +1,6 @@
 ---
-title: Vendor Comparison Table: ServiceNow vs Dynatrace vs Atlassian
-description: Vendor Comparison Table: ServiceNow vs Dynatrace vs Atlassian
+title: "Vendor Comparison Table: ServiceNow vs Dynatrace vs Atlassian"
+description: "Vendor Comparison Table: ServiceNow vs Dynatrace vs Atlassian"
 status: scaffold
 library: TBD
 bloom_level: TBD

@@ -1,6 +1,6 @@
 ---
-title: Query Performance Comparison Chart: RDBMS JOIN Performance by Hop Count
-description: Query Performance Comparison Chart: RDBMS JOIN Performance by Hop Count
+title: "Query Performance Comparison Chart: RDBMS JOIN Performance by Hop Count"
+description: "Query Performance Comparison Chart: RDBMS JOIN Performance by Hop Count"
 status: scaffold
 library: TBD
 bloom_level: TBD

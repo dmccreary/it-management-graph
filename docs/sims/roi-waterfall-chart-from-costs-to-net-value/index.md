@@ -1,6 +1,6 @@
 ---
-title: ROI Waterfall Chart: From Costs to Net Value
-description: ROI Waterfall Chart: From Costs to Net Value
+title: "ROI Waterfall Chart: From Costs to Net Value"
+description: "ROI Waterfall Chart: From Costs to Net Value"
 status: scaffold
 library: TBD
 bloom_level: TBD

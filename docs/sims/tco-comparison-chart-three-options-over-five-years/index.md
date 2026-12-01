@@ -1,6 +1,6 @@
 ---
-title: TCO Comparison Chart: Three Options Over Five Years
-description: TCO Comparison Chart: Three Options Over Five Years
+title: "TCO Comparison Chart: Three Options Over Five Years"
+description: "TCO Comparison Chart: Three Options Over Five Years"
 status: scaffold
 library: TBD
 bloom_level: TBD

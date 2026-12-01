@@ -1,14 +1,16 @@
 ---
 title: "Skill Impact Chart"
 description: "A 2D bubble chart of what skill would have the biggest impact on a textbook"
-image: /sims/skill-impact-chart/skill-impact-chart.png
-og:image: /sims/skill-impact-chart/skill-impact-chart.png
+image: sims/skill-impact-chart/skill-impact-chart.png
+og:image: sims/skill-impact-chart/skill-impact-chart.png
+social:
+    cards: false
 ---
 # Details Tag Content Analysis
 
 This report analyzes all `<details>` tags in the textbook chapters to categorize visualization types and prioritize skill development.
 
-<iframe src="../sims/skill-impact-chart/main.html" width="100%" height="900" scrolling="no"></iframe>
+<iframe src="sims/skill-impact-chart/main.html" width="100%" height="900" scrolling="no"></iframe>
 [View Chart Fullscreen](sims/skill-impact-chart/main.html)
 
 

@@ -1,6 +1,6 @@
 ---
-title: Business Service Mapping Visualization: End-to-End Dependencies
-description: Business Service Mapping Visualization: End-to-End Dependencies
+title: "Business Service Mapping Visualization: End-to-End Dependencies"
+description: "Business Service Mapping Visualization: End-to-End Dependencies"
 status: scaffold
 library: TBD
 bloom_level: TBD
