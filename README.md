@@ -2,6 +2,7 @@
 
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)
 ![MkDocs](https://img.shields.io/badge/Built%20with-MkDocs-526CFE?logo=materialformkdocs)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 ![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222222?logo=github)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 
@@ -45,9 +46,11 @@ cd it-management-graph
 
 # Install MkDocs (if not already installed)
 pip install mkdocs mkdocs-material
+pip install zensical          # also builds with Zensical, the Rust-based successor to MkDocs
 
 # Serve locally
 mkdocs serve
+# or: zensical serve
 ```
 
 Visit [http://127.0.0.1:8000](http://127.0.0.1:8000) to view the site.
@@ -57,10 +60,12 @@ Visit [http://127.0.0.1:8000](http://127.0.0.1:8000) to view the site.
 ```bash
 # Build static site
 mkdocs build
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# or: zensical build -s
 ```
+
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Acknowledgements
 
@@ -68,6 +73,7 @@ This project is built with open source software:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator for project documentation
 - **[MkDocs Material](https://squidfunk.github.io/mkdocs-material/)** - Material Design theme for MkDocs
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis.js](https://visjs.org/)** - Dynamic, browser-based network visualization library
 - **[Python](https://www.python.org/)** - Data processing and validation scripts
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for open source projects
